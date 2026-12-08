@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path');
-const md=fs.readFileSync(path.join(__dirname,'../content/article-11.md'),'utf8');
+const md=fs.readFileSync(path.join(__dirname,'../content/article-11.md'),'utf8').replace(/\r\n/g,'\n');
 const inline=s=>s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2">$1</a>');
 const chunks=md.trim().split(/\n\n+/); const title=chunks.shift().replace(/^# /,''); const lead=chunks.shift();const intro=chunks.shift();let n=0;const toc=[];
 let body=chunks.map(c=>{if(c.startsWith('## ')){const t=c.slice(3),id='s'+(++n);toc.push([id,t]);return `<h2 id="${id}">${t}</h2>`;}if(c.startsWith('### '))return `<h3>${c.slice(4)}</h3>`;if(c.startsWith('- '))return '<ul>'+c.split('\n').map(x=>'<li>'+inline(x.slice(2))+'</li>').join('')+'</ul>';if(/^\d\. /.test(c))return '<ol>'+c.split('\n').map(x=>'<li>'+inline(x.replace(/^\d\. /,''))+'</li>').join('')+'</ol>';return '<p>'+inline(c)+'</p>';}).join('\n');
