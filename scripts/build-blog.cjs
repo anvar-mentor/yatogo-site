@@ -23,6 +23,7 @@ function page(a){const canonical=`${site}/blog/${a.slug}/`;return `<!doctype htm
 <div class="article-grid"><article class="article" id="article"><div class="quick-answer"><strong>Короткий ответ</strong>${esc(a.quick)}</div>
 <div class="article-visual" role="img" aria-label="${esc(a.visual.join(', '))}">${a.visual.map((x,i)=>`<div><span>${i+1}</span><strong>${esc(x)}</strong></div>`).join('')}</div>
 <div class="facts">${a.facts.map(([k,v])=>`<div class="fact"><strong>${esc(k)}</strong>${esc(v)}</div>`).join('')}</div>
+${a.series?'<p class="editorial-context">Практический разбор для иностранных учредителей и предпринимателей. Гражданство, налоговое резидентство и страна регистрации компании проверяются отдельно.</p>':''}
 ${a.sections.map(([id,title,html])=>`<h2 id="${id}">${esc(title)}</h2>${html}`).join('\n')}
 <section class="cta-box"><h2>Получить план действий для вашей ситуации</h2><p>${esc(a.ctaText || 'YATOGO сопровождает регистрацию и дальнейший запуск бизнеса в Узбекистане. Срок сопровождения — от 2 рабочих дней, стоимость рассчитывается индивидуально.')}</p><a class="button" href="/#contact" data-metrika-goal="cta_apply_click">Оставить заявку</a></section>
 <section class="related"><h2>Читайте также</h2><ul>${a.related.map(([t,u])=>`<li><a href="${u}">${esc(t)}</a></li>`).join('')}</ul></section>

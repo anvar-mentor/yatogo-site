@@ -11,6 +11,7 @@ const commonSources = {
 };
 
 module.exports = [
+  ...require('./december-2026/index.cjs'),
   require('./article-14.cjs'),
   require('./article-13.cjs'),
   require('./article-12.cjs'),

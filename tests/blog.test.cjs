@@ -55,8 +55,8 @@ test('sitemap and main pages expose the blog and current contacts',()=>{
   }
 });
 
-test('all blog links resolve and publication dates are staggered',()=>{
-  const expected=['2026-10-22','2026-10-19','2026-10-14','2026-10-08','2026-10-05','2026-10-01','2026-09-27','2026-09-23','2026-09-19','2026-09-15','2026-09-11','2026-09-07','2026-09-03','2026-08-30'];
+test('all blog links resolve and historical dates are preserved without backdating new drafts',()=>{
+  const expected=[...Array(13).fill('2026-12-08'),'2026-10-22','2026-10-19','2026-10-14','2026-10-08','2026-10-05','2026-10-01','2026-09-27','2026-09-23','2026-09-19','2026-09-15','2026-09-11','2026-09-07','2026-09-03','2026-08-30'];
   const dates=[];
   for(const [file] of pages.slice(1)){
     const html=read(file);
@@ -68,7 +68,7 @@ test('all blog links resolve and publication dates are staggered',()=>{
     }
   }
   assert.deepEqual(dates.sort().reverse(),expected);
-  assert.equal((read('blog/index.html').match(/class="article-card(?: article-card--illustrated)?"/g)||[]).length,14);
+  assert.equal((read('blog/index.html').match(/class="article-card(?: article-card--illustrated)?"/g)||[]).length,27);
 });
 
 test('preview serves clean blog URLs and keeps missing articles as 404',async()=>{
