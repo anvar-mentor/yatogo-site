@@ -55,8 +55,8 @@ test('sitemap and main pages expose the blog and current contacts',()=>{
   }
 });
 
-test('all blog links resolve and historical dates are preserved without backdating new drafts',()=>{
-  const expected=[...Array(13).fill('2026-12-08'),'2026-10-22','2026-10-19','2026-10-14','2026-10-08','2026-10-05','2026-10-01','2026-09-27','2026-09-23','2026-09-19','2026-09-15','2026-09-11','2026-09-07','2026-09-03','2026-08-30'];
+test('all blog links resolve and publication dates follow the owner approved schedule',()=>{
+  const expected=['2026-12-08','2026-12-04','2026-12-01','2026-11-27','2026-11-24','2026-11-20','2026-11-17','2026-11-13','2026-11-10','2026-11-06','2026-11-03','2026-10-30','2026-10-26','2026-10-22','2026-10-19','2026-10-14','2026-10-08','2026-10-05','2026-10-01','2026-09-27','2026-09-23','2026-09-19','2026-09-15','2026-09-11','2026-09-07','2026-09-03','2026-08-30'];
   const dates=[];
   for(const [file] of pages.slice(1)){
     const html=read(file);
@@ -69,6 +69,22 @@ test('all blog links resolve and historical dates are preserved without backdati
   }
   assert.deepEqual(dates.sort().reverse(),expected);
   assert.equal((read('blog/index.html').match(/class="article-card(?: article-card--illustrated)?"/g)||[]).length,27);
+});
+
+test('new series advances 3–4 days from October 22 and dates agree in visible content and schema',()=>{
+ let previous='2026-10-22';
+ for(const article of require('../content/december-2026/index.cjs')){
+  const days=(Date.parse(article.published)-Date.parse(previous))/86400000;
+  assert.ok(days===3||days===4,article.slug+' must keep a 3–4 day interval');
+  const html=read('blog/'+article.slug+'/index.html');
+  assert.ok(html.includes('Опубликовано: '+article.publishedText));
+  assert.ok(html.includes('property="article:published_time" content="'+article.published+'"'));
+  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
+  assert.equal(graph.find(x=>x['@type']==='BlogPosting').datePublished,article.published);
+  assert.equal(graph.find(x=>x['@type']==='BlogPosting').dateModified,'2026-12-08');
+  previous=article.published;
+ }
+ assert.equal(previous,'2026-12-08');
 });
 
 test('preview serves clean blog URLs and keeps missing articles as 404',async()=>{
