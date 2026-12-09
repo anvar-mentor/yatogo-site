@@ -11,6 +11,6 @@ if(token.startsWith('<')){let meta=/^<meta /i.test(token),contentKey=(token.matc
 if(!CYR.test(decode(token)))return token;const raw=decode(token),translated=fn(raw);return (/^\s/.test(raw)?' ':'')+esc(translated)+(/\s$/.test(raw)?' ':'');
 }).join('')}
 function collect(){let strings=new Set(),files=[...JSON.parse(fs.readFileSync(path.join(ROOT,'rebuild-content/build-manifest.json'))).pages,'/privacy/'];for(let u of files){let h=fs.readFileSync(path.join(ROOT,u.slice(1),'index.html'),'utf8');processHTML(h,s=>{if(CYR.test(s))strings.add(norm(s));return s});let match=h.match(/data-review-items="([^"]+)"/);if(match)try{jsonWalk(JSON.parse(decode(match[1])),s=>{strings.add(norm(s));return s})}catch{}}
-for(let file of ['app.js','creative.js','refinement.js']){let source=fs.readFileSync(path.join(ROOT,'assets/rebuild',file),'utf8');for(let m of source.matchAll(/'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"/g)){let s=m[1]??m[2];if(CYR.test(s)&&s.length<800&&!/[<>]|querySelector|textContent|function/.test(s))strings.add(norm(s.replace(/\\n/g,' ')))}}
+for(let file of ['app.js','creative.js','refinement.js','accounting-prices.js']){let source=fs.readFileSync(path.join(ROOT,'assets/rebuild',file),'utf8');for(let m of source.matchAll(/'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"/g)){let s=m[1]??m[2];if(CYR.test(s)&&s.length<800&&!/[<>]|querySelector|textContent|function/.test(s))strings.add(norm(s.replace(/\\n/g,' ')))}}
 return [...strings].filter(Boolean)}
 module.exports={ROOT,CYR,decode,norm,esc,processHTML,collect,jsonWalk};
