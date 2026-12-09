@@ -1,6 +1,4 @@
-node_modules/
-.DS_Store
-.env
-.env.local
-.vercel
-test-results/
+/review/
+/node_modules/
+/dist/
+*.log

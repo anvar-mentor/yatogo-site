@@ -1,0 +1,11 @@
+{
+  "name": "yatogo-multipage",
+  "private": true,
+  "version": "0.1.0",
+  "description": "YATOGO multipage review build. Not deployed.",
+  "scripts": {
+    "build": "node scripts/build-rebuild.cjs && node scripts/build-seo.cjs",
+    "preview": "node scripts/preview-rebuild.cjs",
+    "test": "node --test tests/rebuild.test.cjs tests/refinement.test.cjs"
+  }
+}

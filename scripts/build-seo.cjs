@@ -5,6 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
+if(require.main===module && fs.readFileSync(path.join(root,'index.html'),'utf8').includes('site-v2')){ require('./build-languages.cjs').build(); return; }
 const read = file => fs.readFileSync(path.join(root, file), 'utf8').replace(/\r\n/g, '\n');
 const context = { window: {} };
 for (const file of ['site.config.js', 'assets/js/i18n.js', 'assets/js/reviews.js']) {

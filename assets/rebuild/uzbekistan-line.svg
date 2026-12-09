@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 580" fill="none">
+<title>Архитектурные мотивы Узбекистана</title><desc>Авторская схематическая линейная композиция с мотивами Регистана, Кальта-Минора и Ташкентской телебашни. Не архитектурный чертёж.</desc>
+<defs><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#e2eee5"/><stop offset="1" stop-color="#f3f7ef" stop-opacity="0"/></linearGradient><pattern id="tile" width="22" height="22" patternUnits="userSpaceOnUse"><path d="m11 1 10 10-10 10L1 11Z" stroke="#87b9a3" stroke-width=".75"/></pattern></defs>
+<path d="M15 490h1030v90H15z" fill="url(#ground)"/><ellipse cx="564" cy="492" rx="456" ry="27" fill="#b4d4c1" opacity=".18"/>
+<g stroke="#6f9e87" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 489h1010M55 505h950M130 521h797" opacity=".4"/>
+<!-- Kalta-Minor-inspired tapered, unfinished minaret -->
+<path d="M112 477c4-43 8-105 13-188h67c5 83 9 145 13 188Z" fill="#e2efe4"/>
+<path d="M124 289h70v-11h-70zM121 309h76M119 328h80M118 350h82M116 365h86M115 390h88M113 412h92M112 438h94M110 477h99M128 281h62"/>
+<path d="M122 317h73v10h-73M118 372h83v11h-83M115 420h88v11h-88" fill="url(#tile)"/>
+<path d="m140 477 2-20q16-20 32 0l2 20M133 291l-8 181m59-181 8 181" opacity=".5"/>
+<!-- wall and domed chambers -->
+<path d="M204 478V401h117v77M210 401h105v-13H210zM227 401v-24h70v24M224 377q0-35 38-64 38 29 38 64Z" fill="#e9f2e7"/>
+<path d="M262 311v-17m-29 83q0-28 29-59 29 31 29 59M246 377q0-25 16-59 16 34 16 59M224 411h77M225 427h75M222 476v-33q10-17 20 0v33m17 0v-33q10-17 20 0v33m17 0v-33q10-17 20 0v33" opacity=".65"/>
+<!-- Registan-inspired central portal and wings -->
+<path d="M316 478V342h126v136M564 478V342h123v136" fill="#eff5e9"/>
+<path d="M320 342h121v-12H320zM565 342h120v-12H565zM328 364h102m149 0h95M328 420h102m149 0h95"/>
+<path d="M435 478V262h134v216" fill="#e3efe2"/>
+<path d="M446 478V275h112v203M457 478V289h91v189"/>
+<path d="M468 478v-91c0-42 14-59 34-77 20 18 34 35 34 77v91M478 478v-89c0-33 8-47 24-63 16 16 24 30 24 63v89"/>
+<path d="M436 261h133v-12H436zM452 249v-8h102v8M469 478v-32h66M476 446v-16h52"/>
+<path d="M329 413v-30q14-24 28 0v30m9 0v-30q14-24 28 0v30m9 0v-30q14-24 28 0v30M577 413v-30q14-24 28 0v30m9 0v-30q14-24 28 0v30m9 0v-30q14-24 28 0v30M329 477v-35q14-24 28 0v35m9 0v-35q14-24 28 0v35m9 0v-35q14-24 28 0v35M577 477v-35q14-24 28 0v35m9 0v-35q14-24 28 0v35m9 0v-35q14-24 28 0v35"/>
+<path d="M310 478V289h17v189M679 478V289h17v189M307 289h23v-11h-23zM676 289h23v-11h-23zM313 278v-29l5-10 6 10v29M682 278v-29l5-10 6 10v29M312 310h13m-13 17h13m-13 16h13m-13 17h13m358-50h13m-13 17h13m-13 16h13m-13 17h13"/>
+<path d="M450 279h103v13H450M450 299h12v166h-12M542 299h12v166h-12" fill="url(#tile)" stroke-width=".7"/>
+<!-- distant modern skyline -->
+<g opacity=".45"><path d="M710 478V369h38v109m9 0V343h32v135m10 0V397h48v81m15 0V382h38v96m8 0V365h42v113m9 0V418h51v60M717 383h23m-23 16h23m-23 16h23m-23 16h23m23-73h18m-18 16h18m-18 16h18m-18 16h18m16 7h34m-34 16h34m-34 16h34m23-46h25m-25 16h25m-25 16h25m-25 16h25"/></g>
+<!-- Tashkent tower-inspired silhouette -->
+<path d="M819 477 842 270h17l23 207M832 477l19-165 19 165M851 269V96m-6 101h12m-12 8h12m-12 8h12M848 96V74h6v22M851 74V35"/>
+<path d="M833 245h36l-6 25h-25zM828 237h46v8h-46zM832 220h38v17h-38zM839 209h24v11h-24z" fill="#dcebdd"/>
+<path d="m819 477 11-130 21-77 22 77 10 130M831 347h41M826 399h51M836 310h30M843 221v14m8-14v14m8-14v14"/>
+<!-- quiet foreground trees -->
+<g opacity=".5"><path d="M79 482v-29m-15-12c0-19 29-19 29 0 20 13 5 33-14 24-19 9-34-11-15-24M981 483v-36m-18-13c0-22 34-22 34 0 22 15 5 38-17 27-22 11-40-13-17-27"/></g>
+</g>
+<g fill="#8ab59a" opacity=".25"><circle cx="735" cy="186" r="2"/><circle cx="766" cy="186" r="2"/><circle cx="797" cy="186" r="2"/><circle cx="735" cy="217" r="2"/><circle cx="766" cy="217" r="2"/><circle cx="797" cy="217" r="2"/></g>
+<path d="M93 190h90m-45-45v90M935 285h70m-35-35v70" stroke="#8ab59a" stroke-width="1" opacity=".3"/>
+</svg>
