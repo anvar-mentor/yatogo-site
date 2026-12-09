@@ -1,0 +1,8 @@
+/* Approved YATOGO architectural rhythm, shared by every language and page. */
+html[data-design] body{background:#e7f1eb}
+html[data-design] .r-section--white{background:rgba(255,255,255,.48)}
+html[data-design] .r-hero{background:transparent}
+html[data-design] .y-ambient{opacity:.65}
+html[data-design=arches] body{background-color:#e3ece5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='230' viewBox='0 0 180 230'%3E%3Cg fill='none' stroke='%230c785d' stroke-opacity='.07'%3E%3Cpath d='M10 230V120Q10 55 90 10Q170 55 170 120V230M30 230V125Q30 75 90 35Q150 75 150 125V230M50 230V130Q50 95 90 65Q130 95 130 130V230'/%3E%3C/g%3E%3C/svg%3E")}
+html[data-design=arches] .r-section--white{background:#f9fcf8b8}
+html[data-design=arches] .r-hero{background:linear-gradient(90deg,#eff5efce,#e3eee38c)}
