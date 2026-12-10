@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "scope": "International business terminology; original RU and UZ are preserved",
+  "terms": [
+    {
+      "ru": "Сопровождение",
+      "en": "Business support",
+      "tr": "İşletme desteği",
+      "zh": "企业服务"
+    },
+    {
+      "ru": "ООО",
+      "en": "LLC / limited liability company",
+      "tr": "limited şirket",
+      "zh": "有限责任公司"
+    },
+    {
+      "ru": "ИП",
+      "en": "sole proprietor",
+      "tr": "şahıs işletmesi",
+      "zh": "个体经营者"
+    },
+    {
+      "ru": "Директор компании",
+      "en": "director",
+      "tr": "şirket müdürü",
+      "zh": "总经理"
+    },
+    {
+      "ru": "Учредитель / участник",
+      "en": "founder / shareholder according to context",
+      "tr": "kurucu / ortak, bağlama göre",
+      "zh": "股东（按上下文使用）"
+    },
+    {
+      "ru": "Юридический адрес",
+      "en": "registered business address",
+      "tr": "şirketin yasal adresi",
+      "zh": "公司注册地址"
+    },
+    {
+      "ru": "YATOGO",
+      "en": "YATOGO",
+      "tr": "YATOGO",
+      "zh": "YATOGO"
+    }
+  ]
+}
