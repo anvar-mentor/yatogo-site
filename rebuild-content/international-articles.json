@@ -1,0 +1,57 @@
+{
+  "otkryt-ooo-v-uzbekistane": {
+    "published": "2026-10-05",
+    "sourceTitle": "Как открыть ООО в Узбекистане гражданину России в 2026 году",
+    "en": {
+      "title": "How to Register a Company in Uzbekistan as a Foreign Founder",
+      "description": "A practical guide for foreign founders: choosing an LLC, preparing documents, appointing a director, arranging a registered address and planning bank checks.",
+      "cover": ["COMPANY REGISTRATION", "Start a company", "in Uzbekistan", "Documents · Director · Banking", "EDITORIAL ILLUSTRATION"],
+      "alt": "A company building above registration documents, illustrating the stages of setting up an LLC",
+      "lead": "Plan the whole route to a working business: registration, the director, a registered address, electronic signatures and banking are connected steps.",
+      "answer": "A foreign national can establish an LLC in Uzbekistan, subject to the rules for the intended activity. Before filing, clarify who the shareholders and director will be, arrange the registered address and check which procedures require personal attendance.",
+      "sections": [
+        ["eligibility", "Choose the business structure", "An LLC is a company with its own legal identity. The shareholder owns an interest in it; the director manages it. These roles can be held by different people. Explain your planned activity, ownership structure and cross-border payments before deciding how to register. Regulated activities may require additional permissions."],
+        ["documents", "Prepare the documents before filing", "Start with the founder’s passport and any required translation, the proposed company name, activities, ownership shares and director details. The corporate documents must meet the registration requirements. If a foreign company is the shareholder, a separate corporate document pack is needed; translation and legalisation requirements depend on the country of issue.", "Arrange a registered business address before submitting the application. Check the right to use the premises and how official correspondence will be received. An address alone does not replace premises or licences required for your activity."],
+        ["identification", "PINFL and electronic signatures", "PINFL is the individual identification number used in Uzbekistan. Identify which people need it and how it will be obtained before arranging digital access. A director’s personal electronic signature and the company’s electronic signature serve different roles. Agree who controls each key and how access will be transferred if the director changes. Keep private keys and passwords secure."],
+        ["remote", "Can the founder stay abroad?", "YATOGO can discuss registration by power of attorney where appropriate. Our standard fully remote route for the founder uses a director who is an Uzbek citizen. Their duties, authority and fees are agreed separately. If the director is a foreign national, plan their personal visit for banking. A power of attorney for registration does not guarantee a remote bank account."],
+        ["bank", "Registration and banking are separate decisions", "Prepare information about the director, shareholders, beneficial owners, activity, counterparties and expected transactions. The bank decides whether to open an account and what identification is required. Company registration does not guarantee bank approval, a particular currency service or a fixed review time."],
+        ["budget", "Plan one-off and monthly costs separately", "Include registration support, translations and any required authorisations in the initial budget. Keep the registered address, accounting and any director services as recurring costs. The scope depends on the project; avoid comparing offers using only the registration fee.", "Before the first transaction, agree accounting responsibilities, reporting dates and access to the company’s documents. YATOGO can help coordinate registration and the next operational steps within the agreed scope."]
+      ],
+      "faq": [["Does the shareholder have to be the director?", "No. Ownership and day-to-day management are different roles. Decide the director’s authority and working arrangements before filing."], ["Does company registration include an approved bank account?", "No. Banking is subject to the bank’s document review and identification requirements."], ["Can YATOGO help after registration?", "Yes. Registered address, accounting and personal business support can be discussed according to your project. Scope and fees are agreed in advance."]]
+    },
+    "tr": {
+      "title": "Yabancı Girişimciler İçin Özbekistan’da Şirket Kuruluşu",
+      "description": "Yabancı kurucular için limited şirket rehberi: belgeler, şirket müdürü, yasal adres, elektronik imza, vekâletle kuruluş ve banka işlemleri.",
+      "cover": ["ŞİRKET KURULUŞU", "Özbekistan’da", "şirket kurmak", "Belgeler · Müdür · Banka", "YATOGO EDİTÖRYAL İLLÜSTRASYON"],
+      "alt": "Kuruluş belgeleri üzerine yerleştirilmiş bir şirket binası ve kuruluş aşamalarını simgeleyen çizim",
+      "lead": "Şirket kuruluşunu tek bir başvurudan ibaret düşünmeyin. Müdür, yasal adres, elektronik imza ve banka hesabı birlikte planlanmalıdır.",
+      "answer": "Yabancı bir kişi, faaliyet alanına ilişkin koşulları yerine getirerek Özbekistan’da limited şirket kurabilir. Başvurudan önce ortakları ve müdürü belirleyin, şirketin yasal adresini hazırlayın ve hangi işlemlerde şahsen bulunmanız gerektiğini netleştirin.",
+      "sections": [
+        ["eligibility", "İşletme türünü seçin", "Limited şirket ayrı bir tüzel kişiliğe sahiptir. Ortak şirkette pay sahibidir; müdür ise şirketi yönetir. Bu görevleri farklı kişiler üstlenebilir. Kuruluş biçimini belirlemeden önce faaliyet alanını, ortaklık yapısını ve uluslararası ödeme ihtiyacını değerlendirin. Düzenlemeye tabi faaliyetler için ek izinler gerekebilir."],
+        ["documents", "Belgeleri başvurudan önce hazırlayın", "Kurucunun pasaportu ve gerektiğinde tercümesi, şirket unvanı, faaliyet alanları, pay dağılımı ve müdür bilgileriyle başlayın. Kuruluş belgeleri kayıt koşullarına uygun hazırlanmalıdır. Ortak yabancı bir şirketse ayrıca kurumsal belgeler gerekir; tercüme ve tasdik koşulları belgenin düzenlendiği ülkeye göre kontrol edilir.", "Başvurudan önce şirketin yasal adresini belirleyin. Taşınmazı kullanma hakkını ve resmî yazışmaların teslim alınmasını kontrol edin. Yasal adres, faaliyet için gereken iş yeri veya izinlerin yerine geçmez."],
+        ["identification", "PINFL ve elektronik imza", "PINFL, Özbekistan’da kullanılan kişisel kimlik numarasıdır. Dijital erişimleri düzenlemeden önce kimlerin bu numaraya ihtiyacı olduğunu ve nasıl alınacağını belirleyin. Müdürün kişisel elektronik imzası ile şirketin elektronik imzası farklı amaçlara hizmet eder. Anahtarların kontrolünü ve müdür değişikliğinde erişim devrini önceden kararlaştırın. Özel anahtarları ve şifreleri güvenli tutun."],
+        ["remote", "Kurucu ülkeye gelmeden işlem yapabilir mi?", "Koşullar uygunsa YATOGO ile vekâletle kuruluş seçeneğini görüşebilirsiniz. Kurucunun tamamen uzaktan ilerlediği standart modelimizde müdür Özbekistan vatandaşıdır. Görevleri, yetkileri ve ücreti ayrıca kararlaştırılır. Yabancı bir müdür atanacaksa banka işlemleri için şahsen gelmesini planlarız. Kuruluş vekâleti, banka hesabının uzaktan açılacağını garanti etmez."],
+        ["bank", "Şirket kaydı ve banka kararı ayrı aşamalardır", "Müdür, ortaklar, gerçek faydalanıcılar, faaliyet, iş ortakları ve beklenen işlemler hakkında bilgi hazırlayın. Hesap açılışı ve kimlik doğrulama koşulları bankanın değerlendirmesine bağlıdır. Şirketin kaydedilmesi; banka onayı, belirli bir döviz hizmeti veya sabit değerlendirme süresi anlamına gelmez."],
+        ["budget", "Tek seferlik ve aylık giderleri ayrı planlayın", "Başlangıç bütçesine kuruluş desteğini, tercümeleri ve gerekiyorsa yetkilendirme işlemlerini ekleyin. Yasal adres, muhasebe ve müdür hizmetlerini düzenli giderler olarak ele alın. Kapsam projeye göre değişir; teklifleri yalnızca kuruluş bedeline bakarak karşılaştırmayın.", "İlk işlemden önce muhasebe sorumluluklarını, beyan takvimini ve şirket belgelerine erişimi belirleyin. YATOGO, kararlaştırılan kapsamda kuruluşu ve sonraki işletme adımlarını koordine edebilir."]
+      ],
+      "faq": [["Ortak aynı zamanda müdür olmak zorunda mı?", "Hayır. Pay sahipliği ve günlük yönetim farklı görevlerdir. Müdürün yetkilerini ve çalışma koşullarını başvurudan önce belirleyin."], ["Şirket kuruluşu onaylanmış banka hesabını da kapsar mı?", "Hayır. Hesap açılışı, bankanın belge incelemesine ve kimlik doğrulama koşullarına bağlıdır."], ["YATOGO kuruluş sonrasında da destek verir mi?", "Evet. Yasal adres, muhasebe ve kişisel iş desteği projenize göre görüşülebilir. Kapsam ve ücretler önceden kararlaştırılır."]]
+    },
+    "zh": {
+      "title": "外国人在乌兹别克斯坦注册公司：有限责任公司办理指南",
+      "description": "面向外国股东的乌兹别克斯坦公司注册指南：所需文件、总经理、公司注册地址、个人识别码、电子签名、委托办理及银行审核。",
+      "cover": ["乌兹别克斯坦公司注册", "注册有限责任公司", "从筹备到开展业务", "文件 · 总经理 · 银行开户", "YATOGO 编辑插画"],
+      "alt": "公司建筑立于注册文件之上，展示有限责任公司从筹备到设立的过程",
+      "lead": "注册只是开业准备的一步。总经理、公司注册地址、电子签名和银行开户，需要一起规划。",
+      "answer": "外国公民可以在符合具体行业要求的前提下，在乌兹别克斯坦设立有限责任公司。提交申请前，应明确股东与总经理人选，落实公司注册地址，并确认哪些手续需要本人到场。",
+      "sections": [
+        ["eligibility", "先选择适合的经营形式", "有限责任公司具有独立法人资格。股东持有公司份额，总经理负责经营管理，两者可以由不同的人担任。决定注册方式之前，应说明计划经营的业务、股权安排和跨境收付款需求。受监管行业可能需要额外许可。"],
+        ["documents", "提交申请前准备好文件", "先准备股东护照及按要求提供的译文、拟用公司名称、经营范围、股权比例和总经理资料。公司设立文件须符合登记要求。若股东为外国公司，还需另行准备公司文件；翻译、认证等要求应按文件签发国逐项确认。", "申请注册前，应落实公司注册地址，核实场所使用依据及官方函件接收安排。注册地址不能替代具体业务所需的实际经营场所或许可。"],
+        ["identification", "个人识别码与电子签名", "PINFL 是乌兹别克斯坦使用的个人识别码。安排线上服务权限之前，应确定哪些人员需要办理以及如何办理。总经理个人的电子签名与公司的电子签名用途不同。应提前约定密钥由谁保管，以及更换总经理时如何移交权限。妥善保管私钥和密码。"],
+        ["remote", "股东可以不来乌兹别克斯坦吗？", "符合条件时，可与 YATOGO 讨论通过授权委托办理公司注册。我们通常为股东安排的全程远程方案，由乌兹别克斯坦公民担任总经理；其职责、权限和费用另行协商。若任命外籍总经理，则应安排其本人到场办理银行手续。注册委托书不代表银行一定接受远程开户。"],
+        ["bank", "公司登记与银行审核是两个环节", "应准备总经理、股东、最终受益人、业务内容、交易伙伴及预计交易等资料。银行自行决定是否受理开户，以及适用的身份核验方式。公司注册成功，不代表银行必然批准开户、提供特定外汇服务或在固定期限内作出决定。"],
+        ["budget", "分开计算一次性支出与每月支出", "启动预算应考虑注册服务、翻译及必要的授权手续。公司注册地址、会计和可能需要的总经理服务，则应列入持续经营成本。具体范围取决于项目，比较方案时不能只看注册费。", "首次交易前，应明确会计责任、申报安排和公司文件的访问权限。YATOGO 可在约定范围内协助衔接公司注册与后续经营准备。"]
+      ],
+      "faq": [["股东必须同时担任总经理吗？", "不必。持股与日常管理是不同角色。应在提交申请前明确总经理权限和工作安排。"], ["公司注册成功是否代表银行账户也已获批？", "不是。开户需要经过银行的文件审核和身份核验。"], ["公司注册后，YATOGO 还能提供哪些帮助？", "可按项目讨论公司注册地址、会计与税务服务及专人商务陪同。具体服务范围和费用提前约定。"]]
+    }
+  }
+}
