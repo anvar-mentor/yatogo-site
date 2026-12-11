@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "languages": [
+    "ru",
+    "en",
+    "tr",
+    "zh-Hans"
+  ],
+  "demandEvidence": "Candidate query groups inferred from service intent and native phrasing. No measured search volumes or ranking promises. GSC baseline is in google-seo-plan.json; comprehensive keyword-tool data unavailable.",
+  "clusters": {
+    "registratsiya-ooo": {
+      "intent": "Commercial: choose LLC registration assistance; broad establishment intent",
+      "audience": "Foreign individuals or corporate shareholders establishing an LLC",
+      "queries": {
+        "ru": [
+          "регистрация ООО в Узбекистане",
+          "открыть ООО в Узбекистане иностранцу"
+        ],
+        "en": [
+          "company registration in Uzbekistan",
+          "register an LLC in Uzbekistan"
+        ],
+        "tr": [
+          "Özbekistan’da şirket kurmak",
+          "Özbekistan limited şirket kuruluşu"
+        ],
+        "zh": [
+          "乌兹别克斯坦注册公司",
+          "外国人在乌兹别克斯坦注册公司"
+        ]
+      },
+      "boundary": "Remote attendance details belong to the dedicated remote service; explanatory articles answer document/process questions."
+    },
+    "ooo-udalenno": {
+      "intent": "Commercial: establish an LLC with the founder abroad",
+      "audience": "Foreign founder or corporate shareholder deciding director and representation arrangements",
+      "queries": {
+        "ru": [
+          "открыть ООО в Узбекистане удаленно",
+          "регистрация компании в Узбекистане по доверенности"
+        ],
+        "en": [
+          "remote company registration in Uzbekistan",
+          "register a company in Uzbekistan by power of attorney"
+        ],
+        "tr": [
+          "Özbekistan uzaktan şirket kuruluşu",
+          "Özbekistan vekâletle şirket kurmak"
+        ],
+        "zh": [
+          "远程在乌兹别克斯坦注册公司",
+          "乌兹别克斯坦公司委托注册"
+        ]
+      },
+      "boundary": "Do not offer remote IP; do not equate registration with remote bank approval."
+    },
+    "buhgalterskoe-soprovozhdenie": {
+      "intent": "Commercial: select monthly accounting and reporting support",
+      "audience": "New or existing companies including zero activity, VAT and cross-border operations",
+      "queries": {
+        "ru": [
+          "бухгалтерское обслуживание в Узбекистане",
+          "бухгалтерские услуги для ООО Узбекистан",
+          "нулевая отчетность Узбекистан"
+        ],
+        "en": [
+          "accounting services in Uzbekistan",
+          "bookkeeping for companies in Uzbekistan"
+        ],
+        "tr": [
+          "Özbekistan muhasebe hizmetleri",
+          "Özbekistan şirket muhasebesi"
+        ],
+        "zh": [
+          "乌兹别克斯坦会计服务",
+          "乌兹别克斯坦公司税务申报"
+        ]
+      },
+      "boundary": "Tax comparison articles explain principles; the service page defines deliverables, inputs and pricing conditions."
+    },
+    "yuridicheskiy-adres": {
+      "intent": "Commercial: obtain or renew a registered business address",
+      "audience": "New LLCs before filing, or existing companies changing/renewing an address",
+      "queries": {
+        "ru": [
+          "юридический адрес в Узбекистане",
+          "юридический адрес для ООО Узбекистан"
+        ],
+        "en": [
+          "registered business address in Uzbekistan",
+          "legal address for a company in Uzbekistan"
+        ],
+        "tr": [
+          "Özbekistan şirket yasal adresi",
+          "Özbekistan şirket adresi"
+        ],
+        "zh": [
+          "乌兹别克斯坦公司注册地址",
+          "乌兹别克斯坦注册地址服务"
+        ]
+      },
+      "boundary": "Address provision does not imply an equipped office or universal bank/tax approval."
+    }
+  }
+}
