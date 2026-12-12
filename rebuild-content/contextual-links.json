@@ -1,0 +1,37 @@
+{
+ "pinfl-v-uzbekistane-dlya-inostranca":{
+  "target":"/services/pinfl-ecp/",
+  "label":{"ru":"ПИНФЛ и ЭЦП: сопровождение YATOGO","en":"PINFL and electronic signature assistance — YATOGO","tr":"PINFL ve elektronik imza desteği — YATOGO","zh":"YATOGO 个人识别码与电子签名办理协助"},
+  "anchors":{"ru":{"paragraph":4,"phrase":"обращение за ПИНФЛ"},"en":{"paragraph":4,"phrase":"application for PINFL"},"tr":{"paragraph":4,"phrase":"PINFL başvurusuna"},"zh":{"paragraph":4,"phrase":"PINFL的申请"}}
+ },
+ "otkryt-ooo-v-uzbekistane":{
+  "target":"/services/registratsiya-ooo/",
+  "label":{"ru":"Регистрация ООО с YATOGO","en":"Company registration with YATOGO","tr":"YATOGO ile şirket kuruluşu","zh":"YATOGO 公司注册服务"},
+  "anchors":{"ru":{"paragraph":17,"phrase":"регистрации ООО"}}
+ },
+ "ooo-v-uzbekistane-udalenno":{
+  "target":"/services/ooo-udalenno/",
+  "label":{"ru":"Удалённая регистрация ООО: условия сопровождения YATOGO","en":"Remote company registration: YATOGO service terms","tr":"Uzaktan şirket kuruluşu: YATOGO hizmet koşulları","zh":"YATOGO 远程注册公司服务条件"},
+  "anchors":{"ru":{"paragraph":1,"phrase":"Открытие ООО в Узбекистане удалённо"},"en":{"paragraph":1,"phrase":"Opening an LLC in Uzbekistan remotely"},"tr":{"paragraph":1,"phrase":"Özbekistan&#39;da uzaktan limited şirket açmak"},"zh":{"paragraph":1,"phrase":"在乌兹别克斯坦远程开设有限责任公司"}}
+ },
+ "registratsiya-kompanii-po-doverennosti":{
+  "target":"/services/ooo-udalenno/",
+  "label":{"ru":"Открытие ООО по доверенности с YATOGO","en":"Company registration by power of attorney with YATOGO","tr":"YATOGO ile vekâletle şirket kuruluşu","zh":"YATOGO 授权委托注册公司服务"},
+  "anchors":{"ru":{"paragraph":1,"phrase":"регистрацию компании в Узбекистане по доверенности"},"en":{"paragraph":1,"phrase":"registration of a company in Uzbekistan by proxy"},"tr":{"paragraph":1,"phrase":"Özbekistan&#39;da bir şirketin vekaleten tescilini"},"zh":{"paragraph":1,"phrase":"代理注册乌兹别克斯坦公司"}}
+ },
+ "stoimost-otkrytiya-ooo-v-uzbekistane":{
+  "target":"/prices/",
+  "label":{"ru":"Стоимость услуг и калькуляторы YATOGO","en":"YATOGO pricing and calculators","tr":"YATOGO fiyatları ve hesaplama araçları","zh":"YATOGO 服务费用与计算工具"},
+  "anchors":{"ru":{"paragraph":10,"phrase":"бюджет на бухгалтерию и соблюдение требований после открытия"},"en":{"paragraph":10,"phrase":"a budget for accounting and post-opening compliance"},"tr":{"paragraph":10,"phrase":"muhasebe ve açılış sonrası uyumluluk için bir bütçeye"},"zh":{"paragraph":10,"phrase":"会计和开业后合规预算"}}
+ },
+ "otkryt-ip-v-uzbekistane":{
+  "target":"/services/registratsiya-ip/",
+  "label":{"ru":"Регистрация ИП с личным присутствием: сопровождение YATOGO","en":"In-person sole proprietor registration with YATOGO","tr":"YATOGO ile şahsen katılımlı şahıs işletmesi kaydı","zh":"YATOGO 个体经营者本人到场登记协助"},
+  "anchors":{"ru":{"paragraph":7,"phrase":"регистрации, электронной подписи и сопровождения"}}
+ },
+ "ip-v-uzbekistane-udalenno":{
+  "target":"/services/registratsiya-ip/",
+  "label":{"ru":"Условия регистрации ИП с личным присутствием — YATOGO","en":"In-person sole proprietor registration requirements — YATOGO","tr":"Şahsen katılımlı şahıs işletmesi kaydı koşulları — YATOGO","zh":"YATOGO 个体经营者本人到场登记条件"},
+  "anchors":{"ru":{"paragraph":6,"phrase":"регистрации ИП"}}
+ }
+}
