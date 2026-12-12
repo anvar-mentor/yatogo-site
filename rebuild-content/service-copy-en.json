@@ -337,5 +337,313 @@
         "What to check when choosing a registered address"
       ]
     ]
+  },
+  "pinfl-ecp": {
+    "title": "PINFL and electronic signatures in Uzbekistan",
+    "description": "PINFL, OneID and electronic signature support for foreigners in Uzbekistan: documents, director and company signatures, personal participation and separate fees.",
+    "tag": "Business identifiers and digital access",
+    "intro": "We help arrange your PINFL and the electronic signature you need. We check existing documents first, then agree the application route, your participation and the services to connect.",
+    "audience": "For foreign founders, directors and individual entrepreneurs preparing to work in Uzbekistan.",
+    "price": "Quoted by scope",
+    "priceLabel": "One-off assistance",
+    "priceNote": "We agree our fee after reviewing the required procedures. Certificate fees and other third-party expenses are listed separately.",
+    "result": "A checked starting point, an agreed application route and help with the required access. PINFL, a OneID account and electronic signature certificates are separate items in the scope.",
+    "explainerTitle": "Which identifier or access do you need?",
+    "explainer": [
+      [
+        "PINFL",
+        "A personal identification number. If you already have one, we check it against your current identity document first."
+      ],
+      [
+        "OneID",
+        "An account for government services. Registration requires the document details linked to your PINFL and a mobile number registered in your name."
+      ],
+      [
+        "Personal and company signatures",
+        "A director’s personal signature and a legal entity’s signature serve different purposes. We establish the certificate holder, authority and intended use before applying."
+      ]
+    ],
+    "scope": [
+      "Check existing identifiers and document details",
+      "Plan the application through a Public Services Centre or migration office",
+      "Assist with PINFL and agreed personal procedures",
+      "Help with OneID, personal and company signatures within the agreed scope",
+      "Check the required service access and explain key storage"
+    ],
+    "docs": [
+      "Citizenship, valid passport and any existing PINFL",
+      "Your location and any registration of stay in Uzbekistan",
+      "Whether access is for yourself, a director or a company; company details where relevant",
+      "A mobile number in your name and availability for a visit or representation"
+    ],
+    "steps": [
+      [
+        "Check what already exists",
+        "Establish whether a new application or an update to existing details is needed."
+      ],
+      [
+        "Agree the application route",
+        "Check personal attendance or power of attorney for PINFL, and identity verification separately for signatures."
+      ],
+      [
+        "Assist with the procedures",
+        "Help with the agreed applications and requests from the receiving authority."
+      ],
+      [
+        "Check access",
+        "Verify details and the agreed service access. The holder retains control of keys and passwords."
+      ]
+    ],
+    "presence": "Official PINFL guidance allows an application through a representative at a Public Services Centre. We check the documents and authority for your case. Electronic signature issuance and online identity verification are separate procedures.",
+    "terms": "We do not assume that every access can be obtained remotely or in one visit. Scheduling depends on documents, identity checks and the receiving authority.",
+    "cost": [
+      "The scope may cover PINFL alone, or also OneID, a personal signature, a company signature and accompanied visits.",
+      "We separate YATOGO fees from certificate charges, translations and any notarial work. Tasks already included in a company registration package are not charged twice."
+    ],
+    "faq": [
+      [
+        "Can I obtain PINFL without travelling?",
+        "Public Services Centres allow a representative with a power of attorney. We first check the documents and authority. This does not make all signatures or sole proprietor registration available remotely."
+      ],
+      [
+        "Do I need a new PINFL after changing my passport?",
+        "We first check the existing number and its associated details. A passport replacement alone is not a reason to obtain a second number."
+      ],
+      [
+        "Why is OneID registration failing?",
+        "We check the document used to obtain PINFL, the spelling of the details and ownership of the mobile number against the actual error message."
+      ],
+      [
+        "Does the director’s signature replace the company signature?",
+        "No. Personal and legal entity signatures serve different purposes. The certificate depends on the action and the signatory’s authority."
+      ],
+      [
+        "Should I send my signature file and password?",
+        "Do not send them in the public form or during the initial enquiry. The holder should retain control of the private key and password."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/pinfl-v-uzbekistane-dlya-inostranca/",
+        "PINFL for foreigners: practical guide"
+      ],
+      [
+        "/blog/ecp-dlya-ooo-v-uzbekistane/",
+        "Preparing a company electronic signature"
+      ],
+      [
+        "/services/bankovskiy-schet/",
+        "Business bank account assistance"
+      ],
+      [
+        "/services/registratsiya-ip/",
+        "Sole proprietor registration with personal attendance"
+      ]
+    ],
+    "sources": [
+      [
+        "https://my.gov.uz/ru/page/pini-foreign-persons",
+        "my.gov.uz: PINFL for foreigners (Russian)"
+      ],
+      [
+        "https://id.egov.uz/ru/help",
+        "OneID registration help (Russian)"
+      ],
+      [
+        "https://gov.uz/ru/soliq/sections/view/11769",
+        "Tax Committee: electronic signatures (Russian)"
+      ],
+      [
+        "https://invest.gov.uz/ru/guide/permitting-procedures",
+        "Invest Uzbekistan: PINFL and registration procedures (Russian)"
+      ]
+    ],
+    "edition": "g05"
+  },
+  "bankovskiy-schet": {
+    "title": "Business bank account assistance in Uzbekistan",
+    "description": "Bank account application support for an Uzbek LLC with foreign ownership: director preparation, company documents, beneficial ownership and personal participation.",
+    "tag": "Banking for a foreign-owned Uzbek company",
+    "intro": "We prepare your company and director for a bank application. We clarify documents, expected payments and travel requirements, then assist with agreed procedures and follow-up requests.",
+    "audience": "For an Uzbek LLC with a foreign founder or director. Personal accounts and accounts for a foreign non-resident company require a separate assessment.",
+    "price": "Quoted by scope",
+    "priceLabel": "Preparation and application support",
+    "priceNote": "YATOGO fees are agreed separately from bank charges, translation and notarial costs.",
+    "result": "A document set prepared to the selected bank’s requirements, a director participation plan and application support. The bank decides whether to open the account after its checks.",
+    "scope": [
+      "Review the business, ownership and intended payments",
+      "Clarify the selected bank’s requirements before applying",
+      "Help prepare the director’s PINFL, registration, local phone and personal signature where needed",
+      "Coordinate company documents and beneficial ownership information",
+      "Accompany the director to the bank and assist with agreed follow-up requests"
+    ],
+    "docs": [
+      "Founders and ultimate owners; the director’s identity and location",
+      "Uzbek company documents; incorporation country and ownership structure for a foreign corporate founder",
+      "The director’s valid passport and existing identifiers",
+      "Business activity, counterparty countries, currencies and intended payments"
+    ],
+    "steps": [
+      [
+        "Understand the transactions",
+        "Identify the account and payments the business needs."
+      ],
+      [
+        "Clarify bank requirements",
+        "For a foreign corporate founder, start reviewing the banking documents before forming the Uzbek LLC."
+      ],
+      [
+        "Prepare the application",
+        "Agree documents, identification and director participation."
+      ],
+      [
+        "Support the review",
+        "Help address the bank’s requests. Ongoing service is governed by its terms."
+      ]
+    ],
+    "presence": "Plan a personal visit for a foreign director. With a local director, an application without the foreign founder travelling may be possible, subject to the bank’s requirements. A founder’s power of attorney does not by itself replace director identification.",
+    "terms": "Timing depends on complete documents and the bank’s review. An open account does not automatically authorise every international transfer; the bank reviews transactions under its rules.",
+    "cost": [
+      "Our fee depends on the ownership structure, documents, director preparation and agreed assistance. Bank tariffs and external expenses are separate.",
+      "Work already included in the registration package is not counted twice. Recurring bank charges and accounting are separate expenses."
+    ],
+    "faq": [
+      [
+        "Is a foreign-owned Uzbek LLC a foreign non-resident company account?",
+        "These are different situations. This service concerns an LLC registered in Uzbekistan. An overseas company applying without an Uzbek LLC needs a separate assessment."
+      ],
+      [
+        "Are a passport and PINFL enough?",
+        "There is no universal short checklist. The bank may also request company documents, ownership details, beneficial owner information and expected transactions."
+      ],
+      [
+        "Does the foreign founder have to travel?",
+        "The founder’s and director’s roles differ. We check a no-founder-travel route with a local director; a foreign director should plan to attend."
+      ],
+      [
+        "Can you guarantee approval and international payments?",
+        "The bank decides on the account and transactions. We discuss requirements, possible requests and route restrictions before starting."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/bankovskiy-schet-ooo-v-uzbekistane/",
+        "Company account: documents and preparation"
+      ],
+      [
+        "/services/pinfl-ecp/",
+        "PINFL and electronic signatures"
+      ],
+      [
+        "/services/ooo-udalenno/",
+        "Remote LLC registration"
+      ],
+      [
+        "/services/buhgalterskoe-soprovozhdenie/",
+        "Accounting support"
+      ]
+    ],
+    "sources": [
+      [
+        "https://advice.adliya.uz/ru/document/127",
+        "Ministry of Justice legal portal: bank accounts (Russian)"
+      ]
+    ],
+    "edition": "g05"
+  },
+  "registratsiya-ip": {
+    "title": "Sole proprietor registration in Uzbekistan for foreigners",
+    "description": "Sole proprietor registration support in Uzbekistan: check residence status and business activity, prepare PINFL and documents, agree personal attendance and costs.",
+    "tag": "A business route requiring personal attendance",
+    "intro": "We first check whether sole proprietor registration suits your residence status and intended activity. If the route is applicable, we prepare the documents and assist with registration while you attend in person.",
+    "audience": "For a foreign entrepreneur prepared to visit Uzbekistan. Citizenship alone does not establish eligibility: we check the conditions before you plan the trip.",
+    "price": "Individual quotation",
+    "priceLabel": "After checking eligibility",
+    "priceNote": "LLC package prices are not sole proprietor registration prices. We agree the scope and external expenses in advance.",
+    "result": "A clear assessment of the sole proprietor route and, where applicable, assistance with registration and the next steps. If it is unsuitable, we can assess an LLC instead.",
+    "scope": [
+      "Review residence status, citizenship and intended activity",
+      "Compare sole proprietor and LLC routes for your project",
+      "Prepare the agreed document checklist and PINFL where needed",
+      "Assist with registration procedures requiring your attendance",
+      "Plan digital access, banking and accounting within the agreed scope"
+    ],
+    "docs": [
+      "Citizenship, valid passport and residence status in Uzbekistan",
+      "The exact goods or services, customers and operating locations",
+      "Existing PINFL, registration and electronic access",
+      "Availability to travel, expected staff and international operations"
+    ],
+    "steps": [
+      [
+        "Check suitability",
+        "Review residence status and permitted activities before proceeding with registration costs."
+      ],
+      [
+        "Agree preparation",
+        "Set the document checklist, personal procedures, expenses and visit plan."
+      ],
+      [
+        "Assist with registration",
+        "Support the agreed steps with you attending in person once eligibility is established."
+      ],
+      [
+        "Plan operations",
+        "Discuss banking, accounting and the ongoing obligations for your activity separately."
+      ]
+    ],
+    "presence": "YATOGO assists foreign applicants with sole proprietor registration only with personal attendance. The possibility of obtaining PINFL through a representative does not mean sole proprietor registration can be completed remotely.",
+    "terms": "The registration service time is not the total preparation time. Residence status, PINFL, documents and banking require separate checks. Registration cannot be promised to every foreign applicant.",
+    "cost": [
+      "We quote after assessing residence status, business activity and the required work. State fees, translations and notarial work, where needed, are listed separately.",
+      "Accounting and bank tariffs are separate. LLC registration packages do not set the price of sole proprietor registration."
+    ],
+    "faq": [
+      [
+        "Can I register without travelling?",
+        "YATOGO’s route for a foreign sole proprietor requires personal attendance. A remote project may instead be assessed for an LLC, a different business form."
+      ],
+      [
+        "Is Russian or another citizenship enough?",
+        "No. We first check residence status, documents and the specific activity. We cannot promise that every foreign national is eligible."
+      ],
+      [
+        "Why compare a sole proprietor with an LLC first?",
+        "The structure must fit the activity, participants and business model. Choosing by registration cost alone can lead to an unsuitable route."
+      ],
+      [
+        "Do I need PINFL?",
+        "We check the existing number and required access before submission. Obtaining PINFL is a separate preparation step."
+      ],
+      [
+        "How do I get an exact quote?",
+        "After reviewing status, activity and existing documents, we prepare a proposal. Passport scans are not needed for the initial consultation."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/otkryt-ip-v-uzbekistane/",
+        "Sole proprietor registration: preparation guide"
+      ],
+      [
+        "/blog/ip-v-uzbekistane-udalenno/",
+        "Assessing a remote sole proprietor enquiry"
+      ],
+      [
+        "/services/registratsiya-ooo/",
+        "LLC registration as an alternative"
+      ],
+      [
+        "/services/pinfl-ecp/",
+        "PINFL and electronic signatures"
+      ]
+    ],
+    "sources": [
+      [
+        "https://my.gov.uz/ru/service/57",
+        "my.gov.uz: business registration (Russian)"
+      ]
+    ],
+    "edition": "g05"
   }
 }

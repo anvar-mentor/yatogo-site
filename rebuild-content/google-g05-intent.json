@@ -1,0 +1,70 @@
+{
+  "stage": "G05",
+  "checkedOn": "2026-12-12",
+  "languages": [
+    "ru",
+    "en",
+    "tr",
+    "zh-Hans"
+  ],
+  "routes": [
+    "/services/pinfl-ecp/",
+    "/services/bankovskiy-schet/",
+    "/services/registratsiya-ip/"
+  ],
+  "baseline": {
+    "source": "rebuild-content/google-seo-plan.json",
+    "period": "2026-10-21/2026-12-07",
+    "pinfl": {
+      "impressions": 416,
+      "clicks": 5,
+      "position": 10.13
+    },
+    "ip": {
+      "impressions": 271,
+      "clicks": 9,
+      "position": 7.68
+    },
+    "limitations": "Data predates G01-G03. No fresh API keyword volumes or rankings claimed."
+  },
+  "intent": {
+    "pinfl-ecp": "Service: arrange identifiers and signatures. Existing PINFL and E-signature guides retain instructional intent.",
+    "bankovskiy-schet": "Service: banking preparation for an Uzbek LLC with foreign participation, not personal or overseas non-resident company accounts.",
+    "registratsiya-ip": "Service: eligibility assessment and personal attendance. Do not promise eligibility based solely on citizenship."
+  },
+  "sources": [
+    {
+      "url": "https://my.gov.uz/ru/page/pini-foreign-persons",
+      "supports": "PINFL applications at a Public Services Centre or migration office; representation with power of attorney. Search-readable official content; direct web extraction unavailable."
+    },
+    {
+      "url": "https://id.egov.uz/ru/help",
+      "supports": "Document used for PINFL and phone registered in applicant name for OneID. Official help content found by search."
+    },
+    {
+      "url": "https://gov.uz/ru/soliq/sections/view/11769",
+      "supports": "Personal and legal entity signatures, identification and certificate application. Relevant official text read."
+    },
+    {
+      "url": "https://invest.gov.uz/ru/guide/permitting-procedures",
+      "supports": "PINFL retained on passport replacement; official routes. Relevant official text read."
+    },
+    {
+      "url": "https://my.gov.uz/ru/service/57",
+      "supports": "General state business registration service; not evidence of eligibility for every foreign applicant. Search-readable content; direct extraction unavailable."
+    },
+    {
+      "url": "https://advice.adliya.uz/ru/document/127",
+      "supports": "General bank account framework and bank terms. Not a universal corporate banking document checklist. Relevant official text read."
+    }
+  ],
+  "businessRulesSource": "YATOGO_Knowledge_Base.md and owner-confirmed rules in google-seo-plan.json",
+  "constraints": [
+    "No new price or timeframe invented",
+    "No changes to existing articles, covers, dates or URLs",
+    "No new blanket immigration or tax eligibility claim",
+    "UZ preserved; no active UZ copy development",
+    "No claims of Google ranking improvement",
+    "Generic existing architecture and contact form retained"
+  ]
+}

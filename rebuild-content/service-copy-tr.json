@@ -337,5 +337,313 @@
         "Yasal adres seçerken neler kontrol edilmeli?"
       ]
     ]
+  },
+  "pinfl-ecp": {
+    "title": "Özbekistan’da yabancılar için PINFL ve elektronik imza",
+    "description": "Özbekistan’da PINFL, OneID ve elektronik imza işlemleri: yabancılar için belgeler, müdürün kişisel imzası, şirket imzası, katılım ve ayrı giderler.",
+    "tag": "İş için kimlik numarası ve dijital erişim",
+    "intro": "PINFL ve ihtiyacınız olan elektronik imzanın alınmasına yardımcı oluyoruz. Önce mevcut belgeleri inceliyor, ardından başvuru yolunu, katılımınızı ve gerekli erişimleri kararlaştırıyoruz.",
+    "audience": "Özbekistan’da iş kurmak veya çalışmak için kimlik numarası ve dijital erişimlere ihtiyaç duyan yabancı ortaklar, müdürler ve bireysel girişimciler için.",
+    "price": "Kapsama göre teklif",
+    "priceLabel": "Tek seferlik destek",
+    "priceNote": "Gerekli işlemler incelendikten sonra ücret belirlenir. Sertifika ücretleri ve üçüncü taraf giderleri ayrı gösterilir.",
+    "result": "Kontrol edilmiş bilgiler, kararlaştırılmış başvuru yolu ve gerekli erişimler için destek. PINFL, OneID hesabı ve elektronik imza sertifikaları hizmet kapsamında ayrı kalemlerdir.",
+    "explainerTitle": "Hangi numaraya veya erişime ihtiyacınız var?",
+    "explainer": [
+      [
+        "PINFL",
+        "Kişisel kimlik numarasıdır. Mevcut bir numaranız varsa önce güncel kimlik belgenizle eşleşmesini kontrol ediyoruz."
+      ],
+      [
+        "OneID",
+        "Kamu hizmetlerine erişim hesabıdır. Kayıtta PINFL alınırken kullanılan belgenin bilgileri ve adınıza kayıtlı telefon numarası önemlidir."
+      ],
+      [
+        "Kişisel imza ve şirket imzası",
+        "Müdürün kişisel elektronik imzası ile tüzel kişinin imzası farklı amaçlar taşır. Başvurudan önce sertifika sahibini, yetkiyi ve kullanım amacını belirliyoruz."
+      ]
+    ],
+    "scope": [
+      "Mevcut PINFL ve belge bilgilerinin kontrolü",
+      "Kamu Hizmetleri Merkezi veya göç birimi üzerinden başvuru planı",
+      "PINFL ve kararlaştırılan kişisel işlemlerde destek",
+      "Kararlaştırılan kapsamda OneID, kişisel imza ve şirket imzası desteği",
+      "Gerekli hizmete erişimin kontrolü ve anahtarın saklanmasına ilişkin açıklama"
+    ],
+    "docs": [
+      "Vatandaşlık, geçerli pasaport ve varsa mevcut PINFL",
+      "Bulunduğunuz ülke ve varsa Özbekistan’daki kayıt bilgileriniz",
+      "Erişimin kimin için gerektiği: kendiniz, müdür veya şirket; gerektiğinde şirket bilgileri",
+      "Adınıza kayıtlı telefon numarası ve şahsen gelme veya temsilci kullanma imkânı"
+    ],
+    "steps": [
+      [
+        "Mevcut bilgileri kontrol ediyoruz",
+        "Yeni başvuru mu yoksa mevcut bilgilerin güncellenmesi mi gerektiğini belirliyoruz."
+      ],
+      [
+        "Başvuru yolunu kararlaştırıyoruz",
+        "PINFL için şahsen başvuru veya vekâletnameyi, imza için kimlik doğrulamayı ayrı inceliyoruz."
+      ],
+      [
+        "İşlemlerde destek oluyoruz",
+        "Kararlaştırılan başvuruları ve ilgili kurumun taleplerini takip etmenize yardımcı oluyoruz."
+      ],
+      [
+        "Erişimi kontrol ediyoruz",
+        "Bilgileri ve kararlaştırılan hizmete erişimi kontrol ediyoruz. Anahtar ve şifre sahibinin kontrolünde kalır."
+      ]
+    ],
+    "presence": "Resmî PINFL açıklamasında Kamu Hizmetleri Merkezine vekâletnameyle temsilci üzerinden başvuru öngörülür. Belgeleri ve yetkiyi durumunuza göre kontrol ediyoruz. Elektronik imza ve çevrim içi kimlik doğrulama ayrıca değerlendirilir.",
+    "terms": "Tüm erişimlerin uzaktan veya tek ziyarette alınacağını varsaymıyoruz. Takvim belgelere, kimlik doğrulamaya ve başvuruyu alan kuruma bağlıdır.",
+    "cost": [
+      "Kapsam yalnızca PINFL olabilir veya OneID, kişisel imza, şirket imzası ve ziyaret desteğini de içerebilir.",
+      "YATOGO ücreti; sertifika, tercüme ve gerektiğinde noter giderlerinden ayrılır. Şirket kuruluş paketine dahil olan işler ikinci kez hesaplanmaz."
+    ],
+    "faq": [
+      [
+        "Gelmeden PINFL alabilir miyim?",
+        "Kamu Hizmetleri Merkezine vekâletnameyle temsilci başvurusu mümkündür. Önce belgeleri ve yetkiyi inceliyoruz. Bu yol bütün imzaların veya bireysel girişimci kaydının uzaktan yapılabileceği anlamına gelmez."
+      ],
+      [
+        "Pasaport değişince yeni PINFL gerekir mi?",
+        "Önce mevcut numarayı ve bağlı bilgileri kontrol ediyoruz. Yalnızca pasaport değişti diye ikinci numara alınmaz."
+      ],
+      [
+        "OneID kaydı neden tamamlanmıyor?",
+        "PINFL alınırken kullanılan belgeyi, bilgilerin yazımını ve telefonun kimin adına kayıtlı olduğunu hata mesajına göre kontrol ediyoruz."
+      ],
+      [
+        "Müdürün imzası şirket imzasının yerine geçer mi?",
+        "Hayır. Kişisel imza ile tüzel kişi imzasının amacı farklıdır. Gerekli sertifika yapılacak işleme ve imza yetkisine göre belirlenir."
+      ],
+      [
+        "İmza dosyasını ve şifreyi göndermeli miyim?",
+        "Herkese açık formda veya ilk görüşmede göndermeyin. Özel anahtar ve şifre sahibinin kontrolünde kalmalıdır."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/pinfl-v-uzbekistane-dlya-inostranca/",
+        "Yabancılar için PINFL rehberi"
+      ],
+      [
+        "/blog/ecp-dlya-ooo-v-uzbekistane/",
+        "Şirket elektronik imzasına hazırlık"
+      ],
+      [
+        "/services/bankovskiy-schet/",
+        "Şirket banka hesabı desteği"
+      ],
+      [
+        "/services/registratsiya-ip/",
+        "Şahsen katılımla bireysel girişimci kaydı"
+      ]
+    ],
+    "sources": [
+      [
+        "https://my.gov.uz/ru/page/pini-foreign-persons",
+        "my.gov.uz: yabancılar için PINFL (Rusça)"
+      ],
+      [
+        "https://id.egov.uz/ru/help",
+        "OneID kayıt yardımı (Rusça)"
+      ],
+      [
+        "https://gov.uz/ru/soliq/sections/view/11769",
+        "Vergi Komitesi: elektronik imza (Rusça)"
+      ],
+      [
+        "https://invest.gov.uz/ru/guide/permitting-procedures",
+        "Invest Uzbekistan: PINFL ve kayıt işlemleri (Rusça)"
+      ]
+    ],
+    "edition": "g05"
+  },
+  "bankovskiy-schet": {
+    "title": "Özbekistan’da şirket banka hesabı açılış desteği",
+    "description": "Yabancı ortaklı Özbek şirketi için banka başvurusu: müdürün hazırlığı, şirket belgeleri, ortaklık yapısı, şahsen katılım ve banka koşulları.",
+    "tag": "Yabancı ortaklı Özbek şirketi için bankacılık",
+    "intro": "Şirketinizi ve müdürünüzü banka başvurusuna hazırlıyoruz. Belgeleri, planlanan ödemeleri ve seyahat ihtiyacını netleştiriyor, kararlaştırılan işlemlerde ve ek taleplerde destek oluyoruz.",
+    "audience": "Yabancı ortağı veya müdürü bulunan Özbek limited şirketleri için. Kişisel hesaplar ve yurt dışında kayıtlı şirketlerin hesapları ayrıca değerlendirilir.",
+    "price": "Kapsama göre teklif",
+    "priceLabel": "Hazırlık ve başvuru desteği",
+    "priceNote": "YATOGO ücreti banka tarifeleri, tercüme ve noter giderlerinden ayrı kararlaştırılır.",
+    "result": "Seçilen bankanın taleplerine göre hazırlanmış belgeler, müdürün katılım planı ve başvuru desteği. Hesabın açılmasına banka kendi incelemesinden sonra karar verir.",
+    "scope": [
+      "Faaliyet, ortaklık yapısı ve planlanan ödemelerin incelenmesi",
+      "Başvurudan önce seçilen bankanın taleplerinin netleştirilmesi",
+      "Gerektiğinde müdürün PINFL, kayıt, yerel telefon ve kişisel imza hazırlığı",
+      "Şirket belgeleri ile nihai faydalanıcı bilgilerinin koordinasyonu",
+      "Müdüre bankada eşlik edilmesi ve kararlaştırılan ek taleplerde destek"
+    ],
+    "docs": [
+      "Ortaklar ve nihai sahipler; müdürün kimliği ve bulunduğu yer",
+      "Özbek şirketinin belgeleri; yabancı tüzel kişi ortak varsa kayıt ülkesi ve ortaklık yapısı",
+      "Müdürün geçerli pasaportu ve mevcut kimlik numaraları",
+      "Faaliyet, iş ortaklarının ülkeleri, para birimleri ve planlanan ödemeler"
+    ],
+    "steps": [
+      [
+        "İşlemleri anlıyoruz",
+        "Şirketin ihtiyaç duyduğu hesabı ve ödemeleri belirliyoruz."
+      ],
+      [
+        "Banka taleplerini inceliyoruz",
+        "Yabancı tüzel kişi ortak varsa bankacılık belgelerini Özbek şirketinin kuruluşundan önce değerlendirmeye başlıyoruz."
+      ],
+      [
+        "Başvuruyu hazırlıyoruz",
+        "Belgeleri, kimlik doğrulamayı ve müdürün katılımını kararlaştırıyoruz."
+      ],
+      [
+        "İnceleme sürecinde destek oluyoruz",
+        "Bankanın taleplerine yanıt hazırlanmasına yardımcı oluyoruz; sonraki hizmetler bankanın koşullarına tabidir."
+      ]
+    ],
+    "presence": "Yabancı müdür için şahsen geliş planlanır. Yerel müdürle, bankayla mutabık kalınması şartıyla yabancı ortağın gelmediği bir süreç mümkün olabilir. Ortağın vekâletnamesi tek başına müdürün kimlik doğrulamasının yerini almaz.",
+    "terms": "Süre belgelerin tamamlanmasına ve banka incelemesine bağlıdır. Hesabın açılması her uluslararası ödemenin otomatik olarak kabul edileceği anlamına gelmez.",
+    "cost": [
+      "Ücret ortaklık yapısı, belgeler, müdürün hazırlığı ve kararlaştırılan desteğe bağlıdır. Banka tarifeleri ve dış giderler ayrıdır.",
+      "Kuruluş paketine dahil işler tekrar hesaplanmaz. Düzenli banka komisyonları ve muhasebe ayrı giderlerdir."
+    ],
+    "faq": [
+      [
+        "Yabancı ortaklı Özbek şirketi ile yabancı şirket hesabı aynı mı?",
+        "Hayır. Bu hizmet Özbekistan’da kayıtlı limited şirketin hesabını kapsar. Yerel şirket kurmadan başvuran yabancı tüzel kişi ayrıca değerlendirilir."
+      ],
+      [
+        "Pasaport ve PINFL yeterli mi?",
+        "Her durum için geçerli kısa bir liste yoktur. Banka şirket belgelerini, ortaklık yapısını, nihai faydalanıcıları ve planlanan işlemleri sorabilir."
+      ],
+      [
+        "Yabancı ortağın gelmesi gerekiyor mu?",
+        "Ortağın ve müdürün katılımı farklıdır. Yerel müdürle ortağın gelmediği yolu bankayla inceliyoruz; yabancı müdür için şahsen katılım planlanır."
+      ],
+      [
+        "Hesabı ve uluslararası ödemeleri garanti ediyor musunuz?",
+        "Hesap ve işlemler hakkında banka karar verir. Başlamadan önce gereklilikleri, olası talepleri ve yolun sınırlarını görüşüyoruz."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/bankovskiy-schet-ooo-v-uzbekistane/",
+        "Şirket hesabı: belgeler ve hazırlık"
+      ],
+      [
+        "/services/pinfl-ecp/",
+        "PINFL ve elektronik imza"
+      ],
+      [
+        "/services/ooo-udalenno/",
+        "Uzaktan limited şirket kuruluşu"
+      ],
+      [
+        "/services/buhgalterskoe-soprovozhdenie/",
+        "Muhasebe desteği"
+      ]
+    ],
+    "sources": [
+      [
+        "https://advice.adliya.uz/ru/document/127",
+        "Adalet Bakanlığı hukuk portalı: banka hesabı (Rusça)"
+      ]
+    ],
+    "edition": "g05"
+  },
+  "registratsiya-ip": {
+    "title": "Özbekistan’da yabancılar için bireysel girişimci kaydı",
+    "description": "Özbekistan’da bireysel girişimci kaydı desteği: ikamet statüsü ve faaliyet kontrolü, PINFL, belgeler, şahsen katılım ve giderlerin belirlenmesi.",
+    "tag": "Şahsen katılım gerektiren iş kurma yolu",
+    "intro": "Önce ikamet statünüz ve faaliyetiniz açısından bireysel girişimci kaydının uygunluğunu inceliyoruz. Uygunsa belgeleri hazırlıyor, şahsen katılımınızla kayıt işlemlerinde destek oluyoruz.",
+    "audience": "Özbekistan’a gelmeye hazır yabancı girişimciler için. Vatandaşlık tek başına kayıt hakkını doğrulamaz; seyahatten önce koşulları kontrol ediyoruz.",
+    "price": "Bireysel teklif",
+    "priceLabel": "Uygunluk kontrolünden sonra",
+    "priceNote": "Limited şirket paketleri bireysel girişimci kaydının fiyatı değildir. Kapsam ve dış giderler önceden kararlaştırılır.",
+    "result": "Bireysel girişimci yolunun uygunluğuna ilişkin değerlendirme ve uygun olduğunda kayıt ile sonraki adımlarda destek. Uygun değilse limited şirket seçeneğini inceliyoruz.",
+    "scope": [
+      "İkamet statüsü, vatandaşlık ve faaliyetin incelenmesi",
+      "Projeniz için bireysel girişimci ile limited şirketin karşılaştırılması",
+      "Belge listesinin ve gerektiğinde PINFL işlemlerinin hazırlanması",
+      "Şahsen yapılacak kayıt işlemlerinde destek",
+      "Kararlaştırılan kapsamda dijital erişim, banka ve muhasebe planı"
+    ],
+    "docs": [
+      "Vatandaşlık, geçerli pasaport ve Özbekistan’daki ikamet statüsü",
+      "Satılacak ürün veya hizmetler, müşteriler ve faaliyet yeri",
+      "Mevcut PINFL, kayıt ve elektronik erişimler",
+      "Şahsen gelme imkânı, planlanan çalışanlar ve uluslararası işlemler"
+    ],
+    "steps": [
+      [
+        "Uygunluğu kontrol ediyoruz",
+        "Kayıt masrafından önce ikamet statüsünü ve faaliyetin uygunluğunu inceliyoruz."
+      ],
+      [
+        "Hazırlığı kararlaştırıyoruz",
+        "Belgeleri, kişisel işlemleri, giderleri ve ziyaret planını belirliyoruz."
+      ],
+      [
+        "Kayıtta destek oluyoruz",
+        "Uygunluk doğrulandıktan sonra sizin şahsen katılımınızla kararlaştırılan işlemlere yardımcı oluyoruz."
+      ],
+      [
+        "İşleyişi planlıyoruz",
+        "Bankayı, muhasebeyi ve faaliyete bağlı yükümlülükleri ayrı görüşüyoruz."
+      ]
+    ],
+    "presence": "YATOGO yabancıların bireysel girişimci kaydında yalnızca şahsen katılımla destek verir. PINFL’nin temsilci üzerinden alınabilmesi, girişimci kaydının uzaktan yapılabileceği anlamına gelmez.",
+    "terms": "Kayıt hizmetinin süresi bütün hazırlığın süresi değildir. İkamet, PINFL, belgeler ve bankacılık ayrıca incelenir. Her yabancı için kayıt sözü veremeyiz.",
+    "cost": [
+      "Ücret statü, faaliyet ve destek kapsamı incelendikten sonra belirlenir. Gereken devlet harçları, tercüme ve noter işleri ayrı gösterilir.",
+      "Muhasebe ve banka tarifeleri ayrıdır. Limited şirket paketleri bireysel girişimci ücretini belirlemez."
+    ],
+    "faq": [
+      [
+        "Gelmeden kayıt olabilir miyim?",
+        "YATOGO’nun yabancı bireysel girişimci yolu şahsen katılım gerektirir. Uzaktan proje için farklı bir iş yapısı olan limited şirket ayrıca incelenebilir."
+      ],
+      [
+        "Rus veya başka bir ülke vatandaşı olmak yeterli mi?",
+        "Hayır. Önce ikamet statüsü, belgeler ve belirli faaliyet incelenir. Her yabancının uygun olduğunu söyleyemeyiz."
+      ],
+      [
+        "Neden önce limited şirketle karşılaştırıyorsunuz?",
+        "Yapı faaliyete, katılımcılara ve iş modeline uygun olmalıdır. Yalnızca kayıt ücretine göre seçim uygun olmayan bir yola götürebilir."
+      ],
+      [
+        "PINFL gerekiyor mu?",
+        "Başvurudan önce mevcut numarayı ve gerekli erişimleri kontrol ediyoruz. PINFL alınması ayrı bir hazırlık adımıdır."
+      ],
+      [
+        "Kesin fiyatı nasıl öğrenirim?",
+        "Statü, faaliyet ve hazır belgeler incelendikten sonra teklif hazırlıyoruz. İlk danışmanlık için pasaport kopyası gerekmez."
+      ]
+    ],
+    "related": [
+      [
+        "/blog/otkryt-ip-v-uzbekistane/",
+        "Bireysel girişimci kaydına hazırlık rehberi"
+      ],
+      [
+        "/blog/ip-v-uzbekistane-udalenno/",
+        "Uzaktan kayıt talebinin değerlendirilmesi"
+      ],
+      [
+        "/services/registratsiya-ooo/",
+        "Alternatif olarak limited şirket kuruluşu"
+      ],
+      [
+        "/services/pinfl-ecp/",
+        "PINFL ve elektronik imza"
+      ]
+    ],
+    "sources": [
+      [
+        "https://my.gov.uz/ru/service/57",
+        "my.gov.uz: işletme kaydı (Rusça)"
+      ]
+    ],
+    "edition": "g05"
   }
 }
