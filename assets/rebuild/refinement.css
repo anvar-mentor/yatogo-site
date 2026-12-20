@@ -44,3 +44,12 @@ a[data-social-link]{display:inline-flex;align-items:center;gap:8px}a[data-social
 @media(max-width:640px){.site-v2 .z-testimonial-grid{grid-template-columns:1fr;gap:22px}.site-v2 .z-testimonial-grid .z-video-frame{aspect-ratio:4/5}.site-v2 .z-testimonial-grid .z-video-caption{padding:23px;min-height:0}.site-v2 .z-testimonial-grid .z-video-caption h3{font-size:22px!important}.site-v2 .z-testimonial-grid .z-video-caption p{font-size:15px!important}.site-v2 .z-testimonial-grid .z-video-caption>span{font-size:13px}.site-v2 .z-testimonial-grid .y-quote-stage{padding:25px 23px}.site-v2 .z-testimonial-grid .y-quote-stage blockquote{font-size:22px;line-height:1.75}.site-v2 .z-testimonial-grid .z-video-controls [data-video-time]{display:inline}.site-v2 .z-testimonial-grid .z-video-controls{opacity:1}.site-v2 .z-testimonial-grid .y-quote-stage__bottom button{width:43px;height:43px}}
 @media(prefers-reduced-motion:reduce){.site-v2 .z-testimonial-grid .z-video-controls{transition:none}}
 .site-v2 .z-testimonial-grid .z-video-frame video{object-position:center 8%}
+/* Messenger logos and WeChat QR dialog */
+.z-brand-icon{display:block;width:24px;height:24px;flex:none}a[data-social-link]>.z-brand-icon{width:26px;height:26px}
+.z-socials.z-socials--icons>a.z-brand,.q-footer .z-socials.z-socials--icons>a.z-brand{padding:0;border-color:transparent;background:transparent;align-items:center;justify-content:center;width:43px;height:43px;border-radius:50%}.z-socials--icons>a.z-brand .z-brand-icon{width:36px;height:36px}
+.q-footer .z-socials.z-socials--icons>a.z-brand{width:39px;height:39px;min-height:39px}
+.q-footer .z-socials.z-socials--icons{display:grid;grid-template-columns:repeat(4,39px);gap:8px 10px;justify-content:start}
+.z-socials.z-socials--rail>a.z-brand{padding:0;background:transparent;justify-content:center;border-radius:50%}.z-socials--rail>a.z-brand .z-brand-icon{width:36px;height:36px}
+.z-wechat-dialog{max-width:400px;text-align:center}.z-wechat-dialog h2{font-size:25px;margin:4px 40px 12px}.z-wechat-dialog>p{margin:0 0 14px}.z-wechat-dialog>img{display:block;width:min(260px,100%);height:auto;margin:0 auto 14px}.z-wechat-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}.z-wechat-dialog .z-wechat-actions .r-btn{color:#fff}.z-wechat-touch{display:none}
+@media(hover:none) and (pointer:coarse){.z-wechat-touch{display:block}.z-wechat-actions.z-wechat-touch{display:flex}.z-wechat-mouse{display:none}}
+@media(max-width:1180px){.z-socials--rail>a.z-brand:nth-child(-n+4){display:inline-flex}}
