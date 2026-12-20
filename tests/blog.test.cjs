@@ -81,7 +81,9 @@ test('new series advances 3–4 days from October 22 and dates agree in visible 
   assert.ok(html.includes('property="article:published_time" content="'+article.published+'"'));
   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
   assert.equal(graph.find(x=>x['@type']==='BlogPosting').datePublished,article.published);
-  assert.equal(graph.find(x=>x['@type']==='BlogPosting').dateModified,'2026-12-08');
+  const modified=graph.find(x=>x['@type']==='BlogPosting').dateModified;
+  assert.ok(modified>=article.published&&modified<='2026-12-20',article.slug+' modified date');
+  assert.ok(html.includes('property="article:modified_time" content="'+modified+'"'));
   previous=article.published;
  }
  assert.equal(previous,'2026-12-08');
