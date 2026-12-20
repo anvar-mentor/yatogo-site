@@ -7,7 +7,7 @@
     "audience": "For one or more founders planning a business in Uzbekistan. If a foreign company will be a shareholder, we first review its corporate documents and the banking requirements.",
     "price": "from $650",
     "priceLabel": "Registration packages · one-off",
-    "priceNote": "Classic package price. We agree the suitable package, included work and external costs before starting.",
+    "priceNote": "Classic package price, from 3 working days. We agree what the suitable package includes before starting.",
     "result": "A registered LLC, the agreed company documents and a clear plan for the next steps. The director and registered business address are determined before filing; the bank account is subject to a separate review.",
     "scope": [
       "Review of the activity, shareholders, ownership shares and management structure",
@@ -42,11 +42,11 @@
       ]
     ],
     "presence": "The shareholder and director have different roles. For a foreign director, we plan a personal visit for banking. If the founder intends to remain abroad, we can separately discuss registration by power of attorney with a local director.",
-    "terms": "Classic is advertised from five working days for the agreed scope of assistance. Translations, powers of attorney, additional checks and the bank’s decision affect the overall time required to start operating.",
+    "terms": "Classic takes from 3 working days; Business and Premium take from 2 working days once the documents are ready. Translations, the power of attorney, additional checks and the bank’s decision affect the overall time required to start operating.",
     "cost": [
-      "Published packages: Classic — $650, Business — $900, Premium — $1,150. We match the package to your project rather than assuming the minimum price includes every service.",
-      "The registered business address, ongoing accounting, local director services and additional tasks are included only to the extent explicitly stated in your proposal.",
-      "Translations, certification, delivery, state fees and other third-party payments are checked separately. We do not count an included service twice."
+      "Registration packages: Classic — $650, Business — $900, Premium — $1,150. Remote registration by power of attorney — $1,400.",
+      "The registered address is charged separately every month with every option. Accounting after registration is agreed separately.",
+      "State fees are paid separately with Classic and Business. Premium includes state registration fees but not the work permit fee. Translations, certification and delivery are agreed for each project."
     ],
     "faq": [
       [
@@ -63,11 +63,11 @@
       ],
       [
         "Can you help during my visit?",
-        "Yes. We can agree airport assistance, personal transport, an interpreter where needed and support with business tasks. Scope and fees are agreed separately."
+        "Yes. Business and Premium include private transport and support at every stage of registration. An interpreter and additional business tasks are agreed separately."
       ],
       [
         "What should be checked for a foreign director?",
-        "We also review the director’s employment status and whether confirmation of the right to work is needed. The service scope and state fees are agreed separately."
+        "We check whether confirmation of the right to work is needed. In Premium, we prepare the employment contract and submit the work permit application. The work permit fee is paid separately."
       ]
     ],
     "related": [
@@ -86,30 +86,31 @@
     ]
   },
   "ooo-udalenno": {
-    "title": "Remote Company Registration in Uzbekistan",
-    "description": "Can you register an LLC in Uzbekistan without travelling? Learn how a power of attorney works and when the director may need to visit the bank.",
+    "seoTitle": "Register a Company in Uzbekistan Remotely: $1,400",
+      "title": "Remote Company Registration in Uzbekistan",
+    "description": "Register an LLC in Uzbekistan by power of attorney: $1,400, from 3 working days. State fees, PINFL, e-signature, translation and an initial director included.",
     "tag": "Founder abroad · registration by power of attorney",
-    "intro": "You can stay abroad while a representative registers your LLC in Uzbekistan under a power of attorney. If you also plan to be the director, check first whether the bank requires you to attend in person.",
-    "audience": "For foreign founders and companies organising a business from abroad. The founder’s remote participation and the director’s work are considered separately.",
-    "price": "Priced for your project",
-    "priceLabel": "Individual proposal",
-    "priceNote": "Registration, document preparation, the registered business address, director services and ongoing support are shown separately.",
-    "result": "An agreed registration process with responsibilities divided between the founder, representative and director. You know which documents to send, who signs them and whether a later visit is needed.",
+    "intro": "We register your LLC in Uzbekistan under a power of attorney, so you do not have to travel for registration. We help draft the power of attorney, provide a director for the registration period and then transfer the role to your own director.",
+    "audience": "For foreign founders and companies that want to open an LLC in Uzbekistan from abroad.",
+    "price": "$1,400",
+    "priceLabel": "Remote registration · from 3 working days",
+    "priceNote": "The price includes state registration fees, PINFL, the electronic signature, document translation and the change of director. The registered address is charged separately every month.",
+    "result": "A registered LLC with an electronic signature, company seal and full set of documents, followed by the transfer to your own director. You know in advance which documents to send, who signs them and whether a later visit is needed.",
     "scope": [
-      "Review of the founder’s country, ownership structure and preliminary banking requirements",
-      "Preparation of power of attorney wording for the representative’s specific authority",
-      "Agreement on the registered business address before registration and preparation of corporate documents",
-      "Support with registration, the company’s electronic signature, seal and required access",
-      "A plan for the director’s next steps and handover of company documents"
+      "Review of the founder’s documents and ownership structure",
+      "Help with drafting the power of attorney and document translation",
+      "Incorporation documents, state registration and state fees",
+      "PINFL, electronic signature and company seal",
+      "Our director for the registration period and the later transfer to your own director"
     ],
     "options": [
       [
-        "Director who is an Uzbek citizen",
-        "Our standard route allowing the founder to stay abroad. The director’s authority, working arrangements, remuneration and banking steps are agreed before work begins."
+        "Our director for the registration period",
+        "We register the company with our director. This service is included in the price for the registration period, and the director’s authority is agreed before work begins."
       ],
       [
-        "Foreign director",
-        "Registration by power of attorney may be discussed. We plan the director’s subsequent personal visit for the bank account and clarify the chosen bank’s requirements in advance."
+        "Your own director",
+        "After registration, we transfer the role to your director. If your director is a foreign citizen, we separately check the work permit and whether the bank requires a personal visit."
       ]
     ],
     "docs": [
@@ -132,18 +133,19 @@
         "Check the appropriate certification, translations and delivery arrangements for the country concerned."
       ],
       [
-        "Register and coordinate the next steps",
-        "Support registration and document handover. Banking proceeds under its own requirements."
+        "Register and change the director",
+        "We register the LLC, hand over the documents and electronic signature, then transfer the role to your own director."
       ]
     ],
     "presence": "A power of attorney does not replace beneficial owner checks or identification. The bank decides whether to provide banking services. YATOGO assists foreign sole proprietors only in person; this service concerns LLCs.",
-    "terms": "Timing depends on document readiness, certification, translation, delivery and bank checks. We do not promise a fully remote account or one fixed timeline for every country and ownership structure.",
+    "terms": "Registration takes from 3 working days once we receive the power of attorney and documents. Certification, delivery, the change of director and bank checks take additional time. We do not promise a fully remote account or one fixed timeline for every country and ownership structure.",
     "cost": [
-      "Registration services and the representative’s authority are defined in a proposal for your ownership structure.",
-      "Local director remuneration, the registered business address and accounting have separate terms. Included work is not charged twice.",
-      "Translations, notarial work, applicable certification, delivery and state payments are clarified separately before documents are prepared."
+      "Remote LLC registration costs $1,400. This includes state registration fees, PINFL, the electronic signature, document translation, a director for the registration period and the later change of director.",
+      "The registered address is charged separately every month. Accounting after registration is also agreed separately.",
+      "Costs for certifying and sending documents in your country are clarified before work begins."
     ],
     "faq": [
+      ["How much does remote LLC registration cost and how long does it take?", "$1,400, from 3 working days once we receive the power of attorney and documents. State registration fees, PINFL, the electronic signature, translation and the change of director are included. The registered address is charged separately every month."],
       [
         "Who visits Uzbekistan if the director is foreign?",
         "We plan the foreign director’s personal visit for banking. Any shareholder participation and banking identification are checked for the particular structure."

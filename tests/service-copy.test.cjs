@@ -17,6 +17,6 @@ test('All 16 core service pages have unique native metadata, local links, valid 
 });
 test('Published accounting and registration anchors remain consistent with approved rules',()=>{
  const quote=require('../assets/rebuild/accounting-prices.js');assert.equal(quote({documents:5,staff:0}).price,84);assert.equal(quote({documents:10,staff:1}).price,150);assert.equal(quote({documents:15,staff:3}).price,250);
- const h=read('services/buhgalterskoe-soprovozhdenie/index.html');for(const n of ['84','150','250'])assert.ok(h.includes(n));assert.ok(!h.includes('216 $'));assert.ok(read('services/registratsiya-ooo/index.html').includes('от 5 рабочих дней'));assert.ok(read('services/yuridicheskiy-adres/index.html').includes('48 $ / месяц'));
+ const h=read('services/buhgalterskoe-soprovozhdenie/index.html');for(const n of ['84','150','250'])assert.ok(h.includes(n));assert.ok(!h.includes('216 $'));assert.ok(read('services/registratsiya-ooo/index.html').includes('от 3 рабочих дней'));assert.ok(read('services/yuridicheskiy-adres/index.html').includes('48 $ / месяц'));
 });
 test('Chinese company name remains YATOGO in shared chrome and service pages',()=>{for(const route of ['zh/index.html',...slugs.map(s=>'zh/services/'+s+'/index.html')])assert.ok(!/亚图哥|亚托戈/.test(read(route)),route);});

@@ -7,7 +7,7 @@
     "audience": "Özbekistan’da iş yapmayı planlayan bir veya birden fazla kurucu için. Ortak yabancı bir şirket olacaksa önce kurumsal belgeleri ve bankanın koşullarını inceliyoruz.",
     "price": "650 $’dan başlayan",
     "priceLabel": "Kuruluş paketleri · tek seferlik",
-    "priceNote": "Classic paket bedelidir. Uygun paketi, kapsamı ve dış giderleri işe başlamadan önce kararlaştırıyoruz.",
+    "priceNote": "Classic paket ücretidir, süre 3 iş gününden başlar. Uygun paketin kapsamını işe başlamadan önce kararlaştırıyoruz.",
     "result": "Kaydedilmiş bir limited şirket, kararlaştırılan şirket belgeleri ve sonraki işlemler için açık bir plan. Müdür ve şirketin yasal adresi başvurudan önce belirlenir; banka hesabı ayrıca değerlendirilir.",
     "scope": [
       "Faaliyetin, ortakların, pay dağılımının ve yönetim yapısının değerlendirilmesi",
@@ -42,11 +42,11 @@
       ]
     ],
     "presence": "Ortaklık ve müdürlük farklı görevlerdir. Yabancı müdür için banka işlemlerinde şahsen ziyaret planlanır. Kurucu yurt dışında kalmak istiyorsa yerel müdürle vekâletle kuruluş seçeneğini ayrıca değerlendiriyoruz.",
-    "terms": "Classic için belirtilen süre, kararlaştırılan destek kapsamında 5 iş gününden başlar. Tercüme, vekâlet, ek incelemeler ve bankanın kararı faaliyete geçişin toplam süresini etkiler.",
+    "terms": "Belgeler hazır olduktan sonra süre Classic için 3, Business ve Premium için 2 iş gününden başlar. Tercüme, vekâletname, ek incelemeler ve bankanın kararı faaliyete geçişin toplam süresini etkiler.",
     "cost": [
-      "Yayımlanan paketler: Classic — 650 $, Business — 900 $, Premium — 1.150 $. En düşük bedelin tüm hizmetleri kapsadığını varsaymadan, paketi projenize göre seçiyoruz.",
-      "Şirketin yasal adresi, düzenli muhasebe, yerel müdür hizmeti ve ek görevler yalnızca teklifinizde açıkça belirtilen kapsamda dahildir.",
-      "Tercüme, tasdik, teslimat, devlet harçları ve üçüncü kişilere ödemeler ayrıca kontrol edilir. Pakete dahil bir hizmet ikinci kez hesaplanmaz."
+      "Kuruluş paketleri: Classic — 650 $, Business — 900 $, Premium — 1.150 $. Vekâletle uzaktan kuruluş — 1.400 $.",
+      "Yasal adres tüm seçeneklerde ayrıca ve aylık olarak ödenir. Kuruluş sonrası muhasebe hizmeti ayrıca kararlaştırılır.",
+      "Classic ve Business paketlerinde devlet harçları ayrıca ödenir. Premium pakete kuruluş harçları dahildir, çalışma izni harcı dahil değildir. Tercüme, tasdik ve teslimat projeye göre kararlaştırılır."
     ],
     "faq": [
       [
@@ -63,11 +63,11 @@
       ],
       [
         "Ziyaretim sırasında destek alabilir miyim?",
-        "Evet. Kararlaştırılan plana göre havalimanı desteği, kişisel ulaşım, gerektiğinde tercüman ve iş konularında refakat görüşülebilir. Kapsam ve ücret ayrıca belirlenir."
+        "Evet. Business ve Premium paketlerine özel ulaşım ve kuruluşun her aşamasında refakat dahildir. Tercüman ve ek iş konuları ayrıca kararlaştırılır."
       ],
       [
         "Yabancı müdür için neler kontrol edilmeli?",
-        "Müdürün çalışma statüsü ve çalışma hakkı teyidi gerekip gerekmediği ayrıca değerlendirilir. Hizmet kapsamı ve devlet harçları ayrı kararlaştırılır."
+        "Çalışma hakkı teyidi gerekip gerekmediğini kontrol ediyoruz. Premium pakette iş sözleşmesini hazırlıyor ve çalışma izni başvurusunu yapıyoruz. Çalışma izni harcı ayrıca ödenir."
       ]
     ],
     "related": [
@@ -86,30 +86,31 @@
     ]
   },
   "ooo-udalenno": {
-    "title": "Özbekistan’da Uzaktan Şirket Kuruluşu",
-    "description": "Özbekistan’da vekâletle limited şirket kuruluşu: yerel veya yabancı müdür seçenekleri, kurucu belgeleri, şirketin yasal adresi ve ayrı banka koşulları.",
+    "seoTitle": "Özbekistan’da Uzaktan Şirket Kuruluşu: 1.400 $",
+      "title": "Özbekistan’da Uzaktan Şirket Kuruluşu",
+    "description": "Özbekistan’da vekâletle limited şirket kuruluşu: 1.400 $, 3 iş gününden itibaren. Harçlar, PINFL, e-imza, tercüme ve kuruluş süresince müdür dahildir.",
     "tag": "Kurucu yurt dışında · vekâletle kuruluş",
-    "intro": "Limited şirket kuruluşunu vekâletle organize ediyoruz. Belgeleri düzenlemeden önce müdürü, banka incelemesinin nasıl yürütüleceğini ve şahsen katılım gereken aşamaları belirliyoruz.",
-    "audience": "Kuruluşu yurt dışından organize etmek isteyen yabancı kurucular ve şirketler için. Kurucunun uzaktan katılımı ve müdürün çalışması ayrı değerlendirilir.",
-    "price": "Projeye özel ücret",
-    "priceLabel": "Bireysel teklif",
-    "priceNote": "Kuruluş, belgeler, şirketin yasal adresi, müdür hizmeti ve düzenli destek ayrı gösterilir.",
-    "result": "Kurucu, temsilci ve müdür arasındaki görevleri tanımlanmış bir kuruluş süreci. Hangi belgelerin gönderileceği, kimin imzalayacağı ve sonradan ziyaret gerekip gerekmediği önceden netleşir.",
+    "intro": "Kuruluş için gelmenize gerek kalmadan limited şirketinizi vekâletle kaydediyoruz. Vekâletnamenin hazırlanmasına yardımcı oluyor, kuruluş süresince müdür sağlıyor, ardından görevi sizin müdürünüze devrediyoruz.",
+    "audience": "Özbekistan’da yurt dışından limited şirket kurmak isteyen yabancı kurucular ve şirketler için.",
+    "price": "1.400 $",
+    "priceLabel": "Uzaktan kuruluş · 3 iş gününden itibaren",
+    "priceNote": "Fiyata kuruluş harçları, PINFL, elektronik imza, belge tercümesi ve müdür değişikliği dahildir. Yasal adres ayrıca ve aylık olarak ödenir.",
+    "result": "Elektronik imzası, kaşesi ve belgeleriyle kayıtlı bir limited şirket, ardından sizin müdürünüze devir. Hangi belgelerin gönderileceği, kimin imzalayacağı ve sonradan ziyaret gerekip gerekmediği önceden netleşir.",
     "scope": [
-      "Kurucunun ülkesi, ortaklık yapısı ve ön banka koşullarının incelenmesi",
-      "Temsilcinin belirli yetkilerine uygun vekâlet metninin hazırlanması",
-      "Kuruluş öncesi yasal adresin kararlaştırılması ve kurumsal belgelerin hazırlanması",
-      "Kayıt, şirket elektronik imzası, kaşe ve gerekli erişim işlemlerine destek",
-      "Müdürün sonraki adımları ve şirket belgelerinin devri için plan"
+      "Kurucu belgelerinin ve ortaklık yapısının incelenmesi",
+      "Vekâletname hazırlama desteği ve belgelerin tercümesi",
+      "Kuruluş belgeleri, devlet kaydı ve devlet harçları",
+      "PINFL, elektronik imza ve şirket kaşesi",
+      "Kuruluş süresince bizim müdürümüz ve görevin sonradan sizin müdürünüze devri"
     ],
     "options": [
       [
-        "Özbekistan vatandaşı müdür",
-        "Kurucunun ülkeye gelmeden ilerlediği standart modelimizdir. Müdürün yetkileri, çalışma koşulları, ücreti ve banka işlemleri işe başlamadan önce kararlaştırılır."
+        "Kuruluş süresince bizim müdürümüz",
+        "Şirketi bizim müdürümüzle kaydediyoruz. Bu süredeki müdürlük hizmeti fiyata dahildir; yetkiler işe başlamadan önce kararlaştırılır."
       ],
       [
-        "Yabancı müdür",
-        "Kuruluş vekâletle görüşülebilir. Banka hesabı için müdürün sonradan şahsen gelmesini planlıyor, seçilen bankanın koşullarını önceden netleştiriyoruz."
+        "Sizin müdürünüz",
+        "Kuruluştan sonra görevi sizin müdürünüze devrediyoruz. Müdürünüz yabancıysa çalışma iznini ve bankanın şahsen ziyaret koşulunu ayrıca netleştiriyoruz."
       ]
     ],
     "docs": [
@@ -132,18 +133,19 @@
         "İlgili ülke için uygun tasdik, tercüme ve teslimat düzenini kontrol ediyoruz."
       ],
       [
-        "Kuruluşu ve sonraki işlemleri takip ediyoruz",
-        "Kayıt ve belge devrine destek veriyoruz. Banka işlemleri kendi koşullarına göre yürütülür."
+        "Kuruluşu tamamlıyor, müdürü değiştiriyoruz",
+        "Şirketi kaydediyor, belgeleri ve elektronik imzayı teslim ediyor, ardından görevi sizin müdürünüze devrediyoruz."
       ]
     ],
     "presence": "Vekâlet, gerçek faydalanıcı incelemesinin veya kimlik doğrulamanın yerine geçmez. Bankacılık hizmeti kararını banka verir. Yabancıların şahıs işletmesi kaydına yalnızca şahsen katılımla destek veriyoruz; bu hizmet limited şirket içindir.",
-    "terms": "Süre; belge hazırlığına, tasdike, tercümeye, teslimata ve banka incelemesine bağlıdır. Her ülke ve yapı için aynı süreyi veya tamamen uzaktan banka hesabını vaat etmiyoruz.",
+    "terms": "Kuruluş, vekâletname ve belgeler bize ulaştıktan sonra 3 iş gününden itibaren tamamlanır. Tasdik, teslimat, müdür değişikliği ve banka incelemesi ek süre gerektirir. Her ülke ve yapı için aynı süreyi veya tamamen uzaktan banka hesabını vaat etmiyoruz.",
     "cost": [
-      "Kuruluş hizmetleri ve temsilcinin yetkileri, yapınıza uygun teklifte tanımlanır.",
-      "Yerel müdür ücreti, şirketin yasal adresi ve muhasebenin ayrı koşulları vardır. Dahil olan iş ikinci kez hesaplanmaz.",
-      "Tercüme, noter işlemleri, uygulanacak tasdikler, teslimat ve devlet ödemeleri belgeler düzenlenmeden önce ayrıca netleştirilir."
+      "Uzaktan limited şirket kuruluşunun ücreti 1.400 $’dır. Kuruluş harçları, PINFL, elektronik imza, belge tercümesi, kuruluş süresince müdürlük hizmeti ve sonraki müdür değişikliği dahildir.",
+      "Yasal adres ayrıca ve aylık olarak ödenir. Kuruluş sonrası muhasebe hizmeti de ayrıca kararlaştırılır.",
+      "Belgelerin ülkenizde tasdiki ve gönderimiyle ilgili giderler işe başlamadan önce netleştirilir."
     ],
     "faq": [
+      ["Uzaktan limited şirket kuruluşu ne kadar tutar ve ne kadar sürer?", "Ücret 1.400 $’dır; süre, vekâletname ve belgeler ulaştıktan sonra 3 iş gününden başlar. Kuruluş harçları, PINFL, elektronik imza, tercüme ve müdür değişikliği dahildir. Yasal adres ayrıca ve aylık olarak ödenir."],
       [
         "Müdür yabancıysa kim gelmeli?",
         "Banka işlemleri için yabancı müdürün şahsen ziyaretini planlıyoruz. Ortağın katılımı ve bankanın kimlik doğrulaması somut yapıya göre kontrol edilir."
