@@ -3,19 +3,19 @@
 How do I start a company in Uzbekistan?|Choose a business structure and identify the owners. For an LLC, agree on shares, a director and an address, prepare formation documents and apply for registration. Then arrange banking and bookkeeping separately.
 O‘zbekistonda qanday kompaniya ochish mumkin?|Biznes shakli va ta’sischilarni tanlang. MChJ uchun ulushlar, direktor va manzilni kelishing, ta’sis hujjatlarini tayyorlab, ro‘yxatdan o‘tish uchun ariza bering. Keyin bank hisobvarag‘i va buxgalteriya ishlarini tashkil qiling.
 Özbekistan’da nasıl şirket kurulur?|Şirket türünü ve ortakları belirleyin. Limited şirket için payları, müdürü ve adresi netleştirin. Kuruluş belgelerini hazırlayıp tescil başvurusu yapın. Ardından banka hesabını ve muhasebeyi düzenleyin.
-如何在乌兹别克斯坦开公司？|先选择经营形式并确定出资人。设立有限责任公司时，商定股权比例、董事和注册地址，准备设立文件并提交注册申请。注册后另行办理银行开户和记账事宜。
+如何在乌兹别克斯坦开公司？|先选择经营形式并确定出资人。设立有限责任公司时，商定股权比例、总经理和注册地址，准备设立文件并提交注册申请。注册后另行办理银行开户和记账事宜。
 4|57
 Как иностранцу открыть ООО в Узбекистане?|Сначала определите, кто будет учредителем. Для физлица подготовьте паспортные данные, для компании — сведения о регистрации и полномочиях подписанта. Согласуйте название, адрес и директора. Подготовьте устав и решение об учреждении, затем подайте заявление через центр госуслуг или онлайн, если доступна идентификация.
 How can a foreigner register an LLC in Uzbekistan?|Identify the founder. Gather passport details for an individual or registration and signing authority records for a company. Choose a name, address and director. Prepare the charter and founding resolution, then apply at a public service centre or online if you can verify your identity.
 Chet el fuqarosi O‘zbekistonda MChJni qanday ochadi?|Jismoniy shaxs uchun pasport ma’lumotlarini, kompaniya uchun ro‘yxat va imzo vakolati hujjatlarini tayyorlang. Nom, manzil va direktorni belgilang. Ustav va ta’sis qarorini tayyorlab, davlat xizmatlari markaziga yoki shaxsingizni tasdiqlay olsangiz, onlayn murojaat qiling.
 Bir yabancı Özbekistan’da nasıl limited şirket kurabilir?|Gerçek kişi için pasaport bilgilerini, şirket için sicil ve imza yetkisi belgelerini hazırlayın. Unvan, adres ve müdürü belirleyin. Ana sözleşme ve kuruluş kararıyla kamu hizmet merkezine veya kimliğinizi doğrulayabiliyorsanız çevrimiçi başvurun.
-外国人如何在乌兹别克斯坦注册有限责任公司？|个人出资准备护照信息，公司出资准备注册和签字授权材料。确定公司名称、地址和董事，准备章程及设立决议，再到公共服务中心申请。能在线完成身份核验时也可网上申请。
+外国人如何在乌兹别克斯坦注册有限责任公司？|个人出资准备护照信息，公司出资准备注册和签字授权材料。确定公司名称、地址和总经理，准备章程及设立决议，再到公共服务中心申请。能在线完成身份核验时也可网上申请。
 41|
 Можно ли открыть ООО в Узбекистане без приезда иностранного учредителя?|Да, если регистрационные действия можно поручить представителю. До заверения доверенности согласуйте её текст и порядок признания документов. Если учредитель станет директором, заранее предусмотрите возможную поездку для проверки в банке.
 Can a foreign founder open an Uzbek LLC without travelling?|Yes, if a representative can handle registration. Confirm the wording of the power of attorney and document recognition requirements before notarisation. A founder who will also be director may still need to travel for bank checks.
 Xorijiy ta’sischi kelmasdan MChJ ochishi mumkinmi?|Ha, agar vakil ro‘yxatdan o‘tkazishni bajara olsa. Tasdiqlashdan oldin ishonchnoma matni va hujjatlarni tan olish tartibini kelishing. Ta’sischi direktor ham bo‘lsa, bank uchun safar zarur bo‘lishi mumkin.
 Yabancı ortak Özbekistan’a gelmeden şirket kurabilir mi?|Tescili bir temsilci yapabiliyorsa evet. Noter işleminden önce vekâlet metnini ve belgelerin tanınma koşullarını teyit edin. Ortak aynı zamanda müdürse banka için seyahat gerekebilir.
-外国股东可以不到乌兹别克斯坦就注册公司吗？|如果可由代理人办理注册，就可以。公证前先确认授权书内容和文件认可要求。股东兼任董事时，仍可能需要亲自到银行核验身份。
+外国股东可以不到乌兹别克斯坦就注册公司吗？|如果可由代理人办理注册，就可以。公证前先确认授权书内容和文件认可要求。股东兼任总经理时，仍可能需要亲自到银行核验身份。
 42|$
 Сколько стоит открыть ООО в Узбекистане с учётом первого месяца?|Пример по тарифам YATOGO. Classic — 650 $ разово, адрес — 48 $ в месяц, нулевая отчётность — от 84 $ в месяц. Итого от 132 $ ежемесячно и от 782 $ за первый месяц с регистрацией. Перевод, нотариальные и другие дополнительные расходы в пример не входят. Проверьте, подходит ли тариф нулевой отчётности.
 What does an Uzbek LLC cost in the first month?|Example using YATOGO rates in USD. Classic registration costs $650 once. An address at $48 and basic zero reporting from $84 add at least $132 per month. That puts the first month at $782 before any extras such as translation or notarisation. Confirm eligibility for zero reporting.
@@ -27,7 +27,7 @@ MChJ ochish birinchi oyda qancha turadi?|YATOGO tariflari bo‘yicha misol. Clas
 Can a foreign national direct an Uzbek LLC?|Yes. Before work starts, check whether the director needs confirmation of the right to work or qualifies for an exemption. The appointment alone does not establish work eligibility.
 Chet el fuqarosi MChJ direktori bo‘la oladimi?|Ha. Ish boshlashdan avval direktor uchun ishlash huquqini tasdiqlovchi hujjat kerakligini yoki istisno mavjudligini tekshiring. Tayinlash qarorining o‘zi yetarli bo‘lmasligi mumkin.
 Yabancı biri Özbekistan’da şirket müdürü olabilir mi?|Evet. İşe başlamadan önce çalışma hakkı belgesi gerekip gerekmediğini ve muafiyetleri kontrol edin. Atama kararı tek başına çalışma hakkını belirlemez.
-外国人能担任乌兹别克斯坦有限责任公司的董事吗？|可以。上任工作前，请核实是否需要办理工作权确认文件或符合豁免条件。任命决议本身不能证明工作资格。
+外国人能担任乌兹别克斯坦有限责任公司的总经理吗？|可以。上任工作前，请核实是否需要办理工作权确认文件或符合豁免条件。任命决议本身不能证明工作资格。
 36|$
 Как получить юридический адрес для ООО в Ташкенте?|Выберите помещение, проверьте полномочия арендодателя и согласуйте использование адреса для регистрации. Закрепите в договоре срок, оплату и пересылку почты. У YATOGO адрес стоит 48 $ в месяц.
 How do I get a registered address in Tashkent?|Select premises, verify the landlord’s authority and agree on use for registration. Record the term, fees and mail forwarding in the contract. YATOGO charges $48 per month for the address.
@@ -45,7 +45,7 @@ Vekâletle PINFL alınabilir mi?|Evet. Kamu hizmet merkezi için yabancının pa
 Must the foreign founder travel to open a company bank account?|It depends on the bank and the founder’s role. A founder who also directs the company and signs payments should plan for a possible visit. Otherwise, confirm requirements separately for the owner, director and signatories.
 Hisobvaraq ochish uchun xorijiy ta’sischi kelishi kerakmi?|Bu bank va ta’sischining vazifasiga bog‘liq. U direktor va imzo egasi ham bo‘lsa, shaxsiy tashrif talab qilinishi mumkin. Bankdan mulkdor, direktor va imzo egalari bo‘yicha alohida talablarni so‘rang.
 Banka hesabı için yabancı ortak gelmeli mi?|Bankaya ve ortağın görevine bağlıdır. Ortak aynı zamanda müdür ve imza yetkilisiyse şahsen gelmesi gerekebilir. Bankadan her biri için ayrı teyit alın.
-开立公司银行账户时外国股东必须到场吗？|取决于银行和股东的角色。股东兼任董事及签字人时，可能需要本人到场。若董事另有其人，请分别确认银行对股东、董事及各签字人的要求。
+开立公司银行账户时外国股东必须到场吗？|取决于银行和股东的角色。股东兼任总经理及签字人时，可能需要本人到场。若总经理另有其人，请分别确认银行对股东、总经理及各签字人的要求。
 44|57
 Как иностранцу открыть ИП в Узбекистане?|Начните с проверки статуса проживания и допустимости выбранной деятельности в центре госуслуг. Если регистрация доступна, подготовьте паспорт, ПИНФЛ и сведения об адресе, подайте заявление и оплатите сбор. Одного ПИНФЛ для вывода о праве на ИП недостаточно.
 How can a foreigner register as a sole proprietor in Uzbekistan?|Ask a public service centre to check your residence status and planned activity. If eligible, prepare your passport, PINFL and address details, apply and pay the fee. A PINFL alone does not establish eligibility.
@@ -69,4 +69,4 @@ Cirosuz şirketin muhasebe ücreti nedir?|YATOGO’da en fazla beş belge, çal�
 How can a foreign director obtain a company electronic signature?|Check the director’s PINFL and authority in the company records. For an online company key application, complete MyID verification, pay any applicable fee and obtain the certificate. If verification is unavailable, contact a public service centre.
 Xorijiy direktor MChJ uchun ERIni qanday oladi?|Direktorning JShShIRi va korxona ma’lumotlaridagi vakolatini tekshiring. Yuridik shaxs kaliti uchun onlayn arizada MyID orqali shaxsni tasdiqlang, zarur bo‘lsa to‘lovni bajaring va sertifikatni oling. Muammo bo‘lsa, davlat xizmatlari markaziga murojaat qiling.
 Yabancı müdür şirket için elektronik imzayı nasıl alır?|Müdürün PINFL numarasını ve şirket kayıtlarındaki yetkisini kontrol edin. Tüzel kişi başvurusunda MyID ile kimlik doğrulaması yapın, varsa ücreti ödeyin ve sertifikayı alın. Doğrulama yapılamazsa kamu hizmet merkezine başvurun.
-外籍董事如何办理公司电子签名？|核对董事的个人识别码和公司登记中的授权信息。在线申请法人电子签名密钥时，通过MyID完成身份核验，按要求缴费并领取证书。若无法在线核验，请联系公共服务中心。
+外籍总经理如何办理公司电子签名？|核对总经理的个人识别码和公司登记中的授权信息。在线申请法人电子签名密钥时，通过MyID完成身份核验，按要求缴费并领取证书。若无法在线核验，请联系公共服务中心。
