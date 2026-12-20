@@ -4,7 +4,7 @@ const slugs=['registratsiya-ooo','ooo-udalenno','buhgalterskoe-soprovozhdenie','
 test('All 16 core service pages have unique native metadata, local links, valid contents and visible FAQ schema',()=>{
  const titles=new Set(),descriptions=new Set();let count=0;
  for(const lang of ['ru','en','tr','zh'])for(const slug of slugs){
-  const prefix=lang==='ru'?'':'/'+lang,route=prefix+'/services/'+slug+'/',html=read(route.slice(1)+'index.html'),url='https://yatogo.ru'+route;
+  const prefix=lang==='ru'?'':'/'+lang,route=prefix+'/services/'+slug+'/',html=read(route.slice(1)+'index.html'),url='https://yatogo.uz'+route;
   const title=html.match(/<title>(.*?)<\/title>/)[1],description=html.match(/<meta name="description" content="([^"]+)"/)[1];assert.ok(!titles.has(title),route);assert.ok(!descriptions.has(description),route);titles.add(title);descriptions.add(description);
   assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('href="'+url+'"'));assert.equal((html.match(/hreflang="(?:ru|en|tr|zh-Hans|uz)"/g)||[]).length,5);
   const main=html.match(/<main\b[\s\S]*?<\/main>/)[0];for(const m of main.matchAll(/href="#([^"]+)"/g))assert.ok(main.includes('id="'+m[1]+'"'),route+'#'+m[1]);

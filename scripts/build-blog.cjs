@@ -3,7 +3,7 @@ const fs=require('fs');
 const path=require('path');
 const root=path.resolve(__dirname,'..');
 const articles=require('../content/blog-articles.cjs').sort((a,b)=>b.published.localeCompare(a.published));
-const site='https://yatogo.ru';
+const site='https://yatogo.uz';
 const blogVersion=require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root,'assets/css/blog.css'))).digest('hex').slice(0,12);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const org={"@type":"Organization","@id":`${site}/#organization`,name:'YATOGO',url:`${site}/`,logo:{"@type":"ImageObject",url:`${site}/assets/logo-mark.svg`},telephone:'+998501113939',email:'info.yatogo@gmail.com',sameAs:['https://t.me/infoyatogo','https://wa.me/998501113939']};

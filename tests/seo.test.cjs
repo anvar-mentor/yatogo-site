@@ -14,7 +14,7 @@ test('generated pages stay synchronized with translations and source assets',()=
 test('all languages have a single H1, their own canonical, metadata and valid JSON-LD',()=>{
  const c={window:{}};vm.runInNewContext(read('assets/js/i18n.js'),c);
  for(const lang of ['ru','uz','en']){
-  const html=render(lang),dict=c.window.I18N[lang],url='https://yatogo.ru/'+(lang==='ru'?'':'?lang='+lang);
+  const html=render(lang),dict=c.window.I18N[lang],url='https://yatogo.uz/'+(lang==='ru'?'':'?lang='+lang);
   assert.equal((html.match(/<h1\b/g)||[]).length,1);
   assert.ok(html.includes('<html lang="'+lang+'">'));
   assert.ok(html.includes('<link rel="canonical" href="'+url+'">'));

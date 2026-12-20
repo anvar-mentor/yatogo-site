@@ -1,4 +1,4 @@
-# REVIEW ONLY. Adapt inside the existing HTTPS server for yatogo.ru.
+# REVIEW ONLY. Adapt inside the existing HTTPS server for yatogo.uz.
 # Keep the existing TLS certificates, listen directives and security headers.
 # Replace conflicting existing locations; do not append duplicate location / blocks.
 root /var/www/yatogo;
@@ -41,5 +41,5 @@ location ^~ /deploy/ { return 404; }
 location = /README.md { return 404; }
 
 # In separate, existing HTTP / www server blocks, use a permanent redirect:
-# return 301 https://yatogo.ru$request_uri;
+# return 301 https://yatogo.uz$request_uri;
 # Do not create/replace TLS configuration without inspecting the real server.

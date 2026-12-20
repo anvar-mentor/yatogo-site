@@ -8,13 +8,13 @@ test('every news item has a real cover on its page, card and social preview',()=
   const html=read('news/'+a.slug+'/index.html'),index=read('news/index.html'),home=read('index.html');
   for(const text of [html,index])assert.ok(text.includes('src="'+a.cover+'"'));
   assert.equal(home.includes('src="'+a.cover+'"'),homeItems.includes(a),'home must show the latest three news covers');
-  for(const p of ['og:image','twitter:image'])assert.ok(html.includes('content="https://yatogo.ru'+a.cover+'"'));
+  for(const p of ['og:image','twitter:image'])assert.ok(html.includes('content="https://yatogo.uz'+a.cover+'"'));
   assert.ok(html.includes(a.coverCredit));assert.ok(html.includes('alt="'+a.coverAlt+'"'));
  }
 });
 test('news metadata, source, dates and sitemap agree with the visible content',()=>{
- for(const a of items){const html=read('news/'+a.slug+'/index.html');assert.equal((html.match(/<h1\b/g)||[]).length,1);const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];const article=graph.find(x=>x['@type']==='NewsArticle');assert.equal(article.headline,a.title);assert.equal(article.datePublished,a.published);assert.equal(article.citation,a.source);assert.ok(html.includes(a.eventText));assert.ok(html.includes(a.status));assert.ok(read('sitemap.xml').includes('<loc>https://yatogo.ru/news/'+a.slug+'/</loc>'));assert.ok(html.includes('href="'+a.source+'"'));}
- assert.ok(read('sitemap.xml').includes('<loc>https://yatogo.ru/news/</loc>'));
+ for(const a of items){const html=read('news/'+a.slug+'/index.html');assert.equal((html.match(/<h1\b/g)||[]).length,1);const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];const article=graph.find(x=>x['@type']==='NewsArticle');assert.equal(article.headline,a.title);assert.equal(article.datePublished,a.published);assert.equal(article.citation,a.source);assert.ok(html.includes(a.eventText));assert.ok(html.includes(a.status));assert.ok(read('sitemap.xml').includes('<loc>https://yatogo.uz/news/'+a.slug+'/</loc>'));assert.ok(html.includes('href="'+a.source+'"'));}
+ assert.ok(read('sitemap.xml').includes('<loc>https://yatogo.uz/news/</loc>'));
 });
 test('generators preserve news and render reproducible pages and translated navigation',()=>{
  const files=['index.html','seo/en.html','seo/uz.html','news/index.html',...items.map(a=>'news/'+a.slug+'/index.html'),'sitemap.xml'];const before=files.map(read);require('../scripts/build-news.cjs').build();require('../scripts/build-seo.cjs').build();assert.deepEqual(files.map(read),before);

@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),path=require('path'),{ROOT,esc}=require('./localization.cjs');
 const copy=Object.fromEntries(['ru','en','tr','zh'].map(l=>[l,require('../rebuild-content/service-copy-'+l+'.json')]));
-const origin='https://yatogo.ru';
+const origin='https://yatogo.uz';
 const labels={
  ru:{home:'Главная',services:'Услуги',result:'Что получите',scope:'Что входит в сопровождение',docs:'Что потребуется от вас',steps:'Порядок работы',presence:'Личное участие и сроки',cost:'Стоимость и отдельные расходы',faq:'Частые вопросы',related:'Связанные услуги и инструкции',cta:'Обсудить вашу задачу',toc:'На этой странице',scopeLink:'Что входит',priceLink:'Пакеты и калькуляторы',free:'Первичная консультация бесплатная',privacy:'Для первичного обсуждения не нужны сканы паспорта и ключи ЭЦП. Порядок передачи документов согласуем отдельно.',options:'Два варианта участия директора',source:'Официальная информация о подготовке регистрации',sources:'Основание регистрационных процедур'},
  en:{home:'Home',services:'Services',result:'What you receive',scope:'What the service includes',docs:'What we need from you',steps:'How we work',presence:'Personal participation and timing',cost:'Fees and separate expenses',faq:'Frequently asked questions',related:'Related services and guides',cta:'Discuss your project',toc:'On this page',scopeLink:'What is included',priceLink:'Packages and calculators',free:'The initial consultation is free',privacy:'Passport scans and electronic signature keys are not needed for the initial discussion. We agree a separate process for document transfer.',options:'Two director arrangements',source:'Official information on preparing company registration',sources:'Registration procedure reference'},

@@ -47,13 +47,13 @@ function render(lang) {
   for (const [key, value] of Object.entries({'data-tg-link':'https://t.me/'+config.telegram,'data-wa-link':'https://wa.me/'+config.whatsapp+'?text='+encodeURIComponent(t('contact.waGreeting')),'data-mail-link':'mailto:'+config.email,'data-phone-link':'tel:+'+String(config.phoneDisplay).replace(/\D/g,''),'data-privacy-link':'/privacy/?lang='+lang})) {
     html=html.replace(new RegExp('<a [^>]*\\b'+key+'[^>]*>','g'), tag=>attribute(tag,'href',value));
   }
-  const canonical = 'https://yatogo.ru/'+(lang==='ru'?'':'?lang='+lang);
+  const canonical = 'https://yatogo.uz/'+(lang==='ru'?'':'?lang='+lang);
   html=html.replace(/<link rel="canonical"[^>]*>/, tag=>attribute(tag,'href',canonical));
   html=html.replace(/<meta property="og:url"[^>]*>/, tag=>attribute(tag,'content',canonical));
   const phone='+'+String(config.phoneDisplay).replace(/\D/g,'');
-  const siteSchema={'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':'https://yatogo.ru/#organization',name:config.brandName,url:'https://yatogo.ru/',logo:'https://yatogo.ru/assets/logo-mark.svg',telephone:phone,email:config.email,sameAs:['https://t.me/'+config.telegram,'https://wa.me/'+config.whatsapp]},{'@type':'WebSite','@id':'https://yatogo.ru/#website',name:config.brandName,url:'https://yatogo.ru/',inLanguage:['ru','uz','en'],publisher:{'@id':'https://yatogo.ru/#organization'}}]};
+  const siteSchema={'@context':'https://schema.org','@graph':[{'@type':'Organization','@id':'https://yatogo.uz/#organization',name:config.brandName,url:'https://yatogo.uz/',logo:'https://yatogo.uz/assets/logo-mark.svg',telephone:phone,email:config.email,sameAs:['https://t.me/'+config.telegram,'https://wa.me/'+config.whatsapp]},{'@type':'WebSite','@id':'https://yatogo.uz/#website',name:config.brandName,url:'https://yatogo.uz/',inLanguage:['ru','uz','en'],publisher:{'@id':'https://yatogo.uz/#organization'}}]};
   html=html.replace(/(<script type="application\/ld\+json" id="site-schema">)[\s\S]*?(<\/script>)/,(_,start,end)=>start+JSON.stringify(siteSchema).replace(/</g,'\\u003c')+end);
-  html=html.replace(/(<script type="application\/ld\+json" id="page-schema">)[\s\S]*?(<\/script>)/, (_,start,end)=>start+JSON.stringify({'@context':'https://schema.org','@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:t('meta.title'),description:t('meta.desc'),inLanguage:lang,isPartOf:{'@id':'https://yatogo.ru/#website'},about:{'@id':'https://yatogo.ru/#organization'}}).replace(/</g,'\\u003c')+end);
+  html=html.replace(/(<script type="application\/ld\+json" id="page-schema">)[\s\S]*?(<\/script>)/, (_,start,end)=>start+JSON.stringify({'@context':'https://schema.org','@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:t('meta.title'),description:t('meta.desc'),inLanguage:lang,isPartOf:{'@id':'https://yatogo.uz/#website'},about:{'@id':'https://yatogo.uz/#organization'}}).replace(/</g,'\\u003c')+end);
   const colors=['#0B7A5B','#1F6FB2','#7A4FB5','#B5613A','#2E8C8C','#5B6B7A','#A34A6B'];
   let rowIndex=0;
   html=html.replace(/(<div class="marquee__track">)[\s\S]*?(<\/div>\s*<\/div>)/g, (_,start,end)=>{

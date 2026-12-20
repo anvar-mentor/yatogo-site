@@ -22,7 +22,7 @@ async function run(){
    await page.goto(base+'/?lang='+lang,{waitUntil:'networkidle'});
    assert.equal(await page.locator('html').getAttribute('lang'),lang);
    assert.equal(await page.locator('h1').count(),1);
-   assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://yatogo.ru/'+(lang==='ru'?'':'?lang='+lang));
+   assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://yatogo.uz/'+(lang==='ru'?'':'?lang='+lang));
    const state=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,empty:[...document.querySelectorAll('[data-i18n]')].filter(x=>!x.textContent.trim()).map(x=>x.dataset.i18n),broken:[...document.querySelectorAll('a[href^="#"]')].filter(x=>!document.getElementById(x.hash.slice(1))).map(x=>x.hash),headings:[...document.querySelectorAll('h1,h2,h3,h4')].map(x=>[x.tagName,x.textContent])}));
    assert.equal(state.overflow,false);assert.deepEqual(state.empty,[]);assert.deepEqual(state.broken,[]);
    if(width===390||width===1440){await page.screenshot({path:path.join(output,lang+'-'+width+'-top.png')});}

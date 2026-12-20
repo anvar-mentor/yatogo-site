@@ -45,7 +45,7 @@ an external screenshot/report folder. It stubs messaging and makes no real submi
 
 ## Languages and SEO
 
-- `/` and `?lang=ru` are Russian; canonical is `https://yatogo.ru/`.
+- `/` and `?lang=ru` are Russian; canonical is `https://yatogo.uz/`.
 - `?lang=uz` and `?lang=en` have their own canonical and localized metadata.
 - Explicit query parameters determine language; browser settings and localStorage do not.
 - The language menu keeps real links and supports in-page switching.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yatogo.ru/sitemap.xml
+Sitemap: https://yatogo.uz/sitemap.xml

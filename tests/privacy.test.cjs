@@ -24,7 +24,7 @@ test('main language documents link to the matching policy and expose no old cont
   const html=fs.readFileSync(path.join(root,file),'utf8');
   assert.match(html,new RegExp('data-privacy-link href="/privacy/\\?lang='+lang+'"'));
   assert.match(html,/mailto:info\.yatogo@gmail\.com/);
-  assert.doesNotMatch(html,/info@yatogo\.ru|>г\. Ташкент<|>Toshkent shahri<|>Tashkent, Uzbekistan</);
+  assert.doesNotMatch(html,/info@yatogo\.(?:ru|uz)|>г\. Ташкент<|>Toshkent shahri<|>Tashkent, Uzbekistan</);
  }
 });
 

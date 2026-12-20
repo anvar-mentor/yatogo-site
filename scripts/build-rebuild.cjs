@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('fs'),path=require('path'),vm=require('vm'),crypto=require('crypto');
 const ROOT=path.resolve(__dirname,'..'),BASE=path.resolve(ROOT,'rebuild-content/editorial'),PUBLIC=path.resolve(ROOT,'../backup-before-rebuild-2026-12-08/live');
-const services=require('../rebuild-content/services.cjs'),preview=!process.argv.includes('--production'),origin='https://yatogo.ru';
+const services=require('../rebuild-content/services.cjs'),preview=!process.argv.includes('--production'),origin='https://yatogo.uz';
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const strip=x=>String(x||'').replace(/<[^>]+>/g,'').replaceAll('&amp;','&').replaceAll('&nbsp;',' ').trim();
 const covers=require('../rebuild-content/cover-refresh.cjs');

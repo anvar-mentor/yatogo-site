@@ -136,7 +136,7 @@
 
     document.documentElement.lang = t('html.lang');
     document.title = t('meta.title');
-    var canonical = 'https://yatogo.ru/' + (lang === 'ru' ? '' : '?lang=' + lang);
+    var canonical = 'https://yatogo.uz/' + (lang === 'ru' ? '' : '?lang=' + lang);
     $('link[rel="canonical"]').href = canonical;
     $('meta[property="og:url"]').content = canonical;
     var pageSchema = $('#page-schema');
@@ -171,7 +171,7 @@
     translate();
     // A language change replaces content without a document navigation.
     // Only the known language URL is sent; no form data or arbitrary query values.
-    if (changed) metrika('hit', 'https://yatogo.ru/' + (next === 'ru' ? '' : '?lang=' + next));
+    if (changed) metrika('hit', 'https://yatogo.uz/' + (next === 'ru' ? '' : '?lang=' + next));
     if (updateUrl === false) return;
     try {
       var url = new URL(window.location.href);

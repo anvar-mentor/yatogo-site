@@ -7,10 +7,10 @@ const {createServer}=require('../scripts/preview.cjs');
 const root=path.resolve(__dirname,'..');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
 const pages=[
-  ['blog/index.html','https://yatogo.ru/blog/'],
-  ['blog/registratsiya-kompanii-po-doverennosti/index.html','https://yatogo.ru/blog/registratsiya-kompanii-po-doverennosti/'],
-  ['blog/otkryt-ooo-v-uzbekistane/index.html','https://yatogo.ru/blog/otkryt-ooo-v-uzbekistane/'],
-  ...require('../content/blog-articles.cjs').map(a=>['blog/'+a.slug+'/index.html','https://yatogo.ru/blog/'+a.slug+'/'])
+  ['blog/index.html','https://yatogo.uz/blog/'],
+  ['blog/registratsiya-kompanii-po-doverennosti/index.html','https://yatogo.uz/blog/registratsiya-kompanii-po-doverennosti/'],
+  ['blog/otkryt-ooo-v-uzbekistane/index.html','https://yatogo.uz/blog/otkryt-ooo-v-uzbekistane/'],
+  ...require('../content/blog-articles.cjs').map(a=>['blog/'+a.slug+'/index.html','https://yatogo.uz/blog/'+a.slug+'/'])
 ];
 
 test('blog pages have complete indexable metadata and valid schema',()=>{
@@ -24,7 +24,7 @@ test('blog pages have complete indexable metadata and valid schema',()=>{
     assert.ok(!/TODO|article-1|post-1/.test(html));
     const schemas=[...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/g)].map(x=>JSON.parse(x[1]));
     assert.ok(schemas.length>0);
-    assert.ok(JSON.stringify(schemas).includes('https://yatogo.ru/#organization'));
+    assert.ok(JSON.stringify(schemas).includes('https://yatogo.uz/#organization'));
   }
 });
 
@@ -106,9 +106,9 @@ test('new illustrated articles share a valid cover across card, page and social 
   assert.equal(png.toString('ascii',1,4),'PNG');assert.equal(png.readUInt32BE(16),1200);assert.equal(png.readUInt32BE(20),675);
   const html=read('blog/'+a.slug+'/index.html');
   for(const text of [html,read('blog/index.html')])assert.ok(text.includes('src="'+a.cover+'"'));
-  for(const key of ['og:image','twitter:image'])assert.ok(html.includes(key+'" content="https://yatogo.ru'+a.cover+'"'));
+  for(const key of ['og:image','twitter:image'])assert.ok(html.includes(key+'" content="https://yatogo.uz'+a.cover+'"'));
   assert.ok(html.includes(a.coverCredit));
   const schema=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
-  assert.equal(schema['@graph'].find(x=>x['@type']==='BlogPosting').image,'https://yatogo.ru'+a.cover);
+  assert.equal(schema['@graph'].find(x=>x['@type']==='BlogPosting').image,'https://yatogo.uz'+a.cover);
  }
 });

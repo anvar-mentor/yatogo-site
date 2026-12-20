@@ -1,7 +1,7 @@
 /* YATOGO multipage: shared navigation, contact preparation and media controls. */
 (function(){'use strict';
 const T=text=>window.yatogoTranslateText?window.yatogoTranslateText(text):text;
-const publicHost=/^(www\.)?yatogo\.ru$/.test(location.hostname),counter=113132820;
+const publicHost=/^(www\.)?yatogo\.(uz|ru)$/.test(location.hostname),counter=113132820;
 window.__yatogoEvents=[];
 function goal(name,params){window.__yatogoEvents.push({name,params:params||{}});if(publicHost&&typeof window.ym==='function')try{window.ym(counter,'reachGoal',name,params||{})}catch(_){}}
 // Never send local preview visits to production analytics.
