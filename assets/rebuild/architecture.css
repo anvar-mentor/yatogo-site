@@ -6,3 +6,12 @@ html[data-design] .y-ambient{opacity:.65}
 html[data-design=arches] body{background-color:#e3ece5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='230' viewBox='0 0 180 230'%3E%3Cg fill='none' stroke='%230c785d' stroke-opacity='.07'%3E%3Cpath d='M10 230V120Q10 55 90 10Q170 55 170 120V230M30 230V125Q30 75 90 35Q150 75 150 125V230M50 230V130Q50 95 90 65Q130 95 130 130V230'/%3E%3C/g%3E%3C/svg%3E")}
 html[data-design=arches] .r-section--white{background:#f9fcf8b8}
 html[data-design=arches] .r-hero{background:linear-gradient(90deg,#eff5efce,#e3eee38c)}
+
+/* 2026-12-21: compact text-only page headers */
+.site-v2 .r-page-hero,.r-page-hero.r-page-hero{padding-bottom:20px}
+.site-v2 .r-page-hero .r-browse-intro,.r-page-hero .r-browse-intro{padding:16px 0 6px}
+.site-v2 .r-page-hero .r-browse-intro .r-eyebrow,.r-page-hero .r-browse-intro .r-eyebrow{margin-bottom:12px}
+.site-v2 .r-page-hero .r-browse-intro h1,.r-page-hero .r-browse-intro h1{font-size:clamp(30px,3vw,42px);line-height:1.15;margin:0 0 12px}
+.site-v2 .r-page-hero .r-browse-intro p,.r-page-hero .r-browse-intro p{font-size:16px;line-height:1.65;margin:0 0 8px}
+.site-v2 .r-page-hero+.r-section,.r-page-hero+.r-section{padding-top:40px}
+@media(max-width:760px){.site-v2 .r-page-hero .r-browse-intro,.r-page-hero .r-browse-intro{padding:12px 0 4px}.site-v2 .r-page-hero .r-browse-intro h1,.r-page-hero .r-browse-intro h1{font-size:28px}.site-v2 .r-page-hero+.r-section,.r-page-hero+.r-section{padding-top:28px}}
