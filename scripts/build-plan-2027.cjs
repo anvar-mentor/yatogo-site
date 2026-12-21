@@ -11,10 +11,10 @@ const strip=s=>String(s).replace(/<[^>]+>/g,'');
 const MONTH_RU=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 const MONTH_EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const L={
- ru:{pre:'',dateText:d=>{const[y,m,dd]=d.split('-');return `${+dd} ${MONTH_RU[m-1]} ${y}`},meta:(p,u)=>`<span>Редакция YATOGO</span><span>Опубликовано: ${p}</span><span>•</span><span>Обновлено: ${u}</span><span>•</span><span>Чтение: около 4–6 минут</span>`,
+ ru:{pre:'',dateText:d=>{const[y,m,dd]=d.split('-');return `${+dd} ${MONTH_RU[m-1]} ${y}`},meta:(p,u)=>`<span>Редакция YATOGO</span><span>Опубликовано: ${p}</span><span class="blog-meta__dot" aria-hidden="true">•</span><span>Обновлено: ${u}</span><span class="blog-meta__dot" aria-hidden="true">•</span><span>Чтение: около 4–6 минут</span>`,
   cap:'Собственная редакционная иллюстрация YATOGO. Условная схема.',alt:'Собственная иллюстрация YATOGO: ',yb:'На практике',quick:'Короткий ответ',related:'Читайте также',faq:'Частые вопросы',sources:'Официальные источники',toc:'В статье',tocLabel:'Содержание статьи',
   updated:(p)=>`Материал опубликован ${p} года. Информация носит справочный характер; требования и ставки могут меняться.`},
- en:{pre:'/en',dateText:d=>{const[y,m,dd]=d.split('-');return `${MONTH_EN[m-1]} ${+dd}, ${y}`},meta:(p,u)=>`<span>YATOGO Editorial Board</span><span>Published: ${p}</span><span>•</span><span>Updated: ${u}</span><span>•</span><span>Reading: about 4–6 minutes</span>`,
+ en:{pre:'/en',dateText:d=>{const[y,m,dd]=d.split('-');return `${MONTH_EN[m-1]} ${+dd}, ${y}`},meta:(p,u)=>`<span>YATOGO Editorial Board</span><span>Published: ${p}</span><span class="blog-meta__dot" aria-hidden="true">•</span><span>Updated: ${u}</span><span class="blog-meta__dot" aria-hidden="true">•</span><span>Reading: about 4–6 minutes</span>`,
   cap:'YATOGO&#39;s own editorial illustration. Conditional diagram.',alt:'Own illustration by YATOGO: ',yb:'In practice',quick:'Short answer',related:'Read also',faq:'Frequently asked questions',sources:'Official sources',toc:'In the article',tocLabel:'Contents of the article',
   updated:(p)=>`The material was published on ${p}. The information is for reference only; requirements and rates may vary.`}
 };

@@ -2301,7 +2301,7 @@
   "ПИНФЛ используется для OneID, государственных, банковских и договорных процедур, поэтому иностранному учредителю он часто необходим.": "PINFL, OneID, hükümet, bankacılık ve sözleşme prosedürleri için kullanılır, bu nedenle genellikle yabancı bir kurucu için gereklidir.",
   "Корпоративное назначение и право выполнять трудовую деятельность — разные вопросы. В зависимости от статуса может потребоваться подтверждение права на работу.": "Kurumsal atama ile istihdamı gerçekleştirme hakkı farklı konulardır. Duruma bağlı olarak çalışmaya uygunluk kanıtı gerekli olabilir.",
   "Обработка корректного заявления может занимать до 30 минут, но документы, ПИНФЛ, ЭЦП, разрешения и банковская проверка увеличивают общий срок. YATOGO регистрирует ООО: Classic — от 3 рабочих дней, Business и Premium — от 2.": "Doğru bir başvurunun işleme alınması 30 dakika kadar sürebilir ancak belgeler, PINFL, dijital imza, izinler ve banka doğrulaması toplam süreyi artırır. YATOGO projeye 2 iş gününden itibaren eşlik ediyor.",
-  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "Tek bir miktar yoktur. YATOGO, belgeleri, adresi, müdürü, bankayı ve destek formatını dikkate alarak maliyeti ayrı ayrı hesaplar.",
+  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "Tek bir miktar yoktur. Maliyetler belgelere, vekaletname, yasal adres, müdür, banka, lisanslar ve destek kapsamına bağlıdır. YATOGO maliyeti bireysel olarak hesaplar.",
   "Это зависит от банка, состава участников и дистанционной идентификации. Для компании с иностранным учредителем удалённое открытие нельзя считать гарантированным.": "Bu, bankaya, katılımcıların yapısına ve uzaktan kimlik tespitine bağlıdır. Kurucusu yabancı olan bir şirket için uzaktan açılma garantili sayılamaz.",
   "Закон об обществах с ограниченной ответственностью № 310-II": "310-II Sayılı Limited Şirketler Kanunu",
   "Закон об инвестициях и инвестиционной деятельности № ЗРУ-598": "ZRU-598 Sayılı Yatırımlar ve Yatırım Faaliyetleri Kanunu",
@@ -2400,7 +2400,6 @@
   "банк выбирают только после регистрации;": "bir banka ancak kayıttan sonra seçilir;",
   "не проверено право иностранного директора на работу;": "yabancı müdürün çalışma hakkı doğrulanmadı;",
   "регистрацию компании ошибочно считают полностью готовым запуском бизнеса.": "bir şirketin tescili yanlışlıkla bir işletmenin tamamen hazır bir lansmanı olarak kabul edilir.",
-  "YATOGO сопровождает регистрацию и дальнейший запуск бизнеса в Узбекистане. Срок сопровождения — от 2 рабочих дней, стоимость рассчитывается индивидуально.": "YATOGO, Özbekistan'da bir işletmenin tescili ve daha fazla başlatılmasına eşlik etmektedir. Destek süresi 2 iş günüdür, maliyet ayrı ayrı hesaplanır.",
   "Полная инструкция по открытию ООО": "Bir LLC açmak için talimatların tamamı",
   "Документы для иностранного учредителя": "Yabancı bir kurucu için belgeler",
   "ПИНФЛ для иностранца": "Yabancılar için PINFL",
@@ -3204,7 +3203,6 @@
   "Иллюстрация YATOGO: офисное здание, отметка юридического адреса и список проверок перед арендой": "YATOGO illüstrasyonu: ofis binası, yasal adres işaretleme ve kiracılık öncesi kontrol listesi",
   "ПИНФЛ, документы, директор, юридический адрес, ЭЦП, банк и возможности дистанционной регистрации.": "PINFL, belgeler, direktör, yasal adres, dijital imza, banka ve uzaktan kayıt seçenekleri.",
   "Пошаговая инструкция: ПИНФЛ, документы, директор, юридический адрес, ЭЦП, банк и удалённое оформление.": "Adım adım talimatlar: PINFL, belgeler, direktör, yasal adres, dijital imza, banka ve uzaktan kayıt.",
-  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "Tek bir miktar yoktur. Maliyetler belgelere, vekaletname, yasal adres, müdür, banka, lisanslar ve destek kapsamına bağlıdır. YATOGO maliyeti bireysel olarak hesaplar.",
   "Директор, юридический адрес и ЭЦП": "Direktör, yasal adres ve dijital imza",
   "Нет. Она зависит от учредителей, документов, юридического адреса, директора, банка и формата сопровождения.": "Hayır. Kuruculara, belgelere, yasal adrese, yöneticiye, bankaya ve destek formatına bağlıdır.",
   "Бухгалтерия, банковское обслуживание, юридический адрес, отчётность и отраслевые разрешения при необходимости.": "Muhasebe, bankacılık hizmetleri, yasal adres, raporlama ve gerekiyorsa sektör izinleri.",
@@ -3269,5 +3267,6 @@
   "До 5 документов в месяц, без сотрудников. Нулевая отчётность; фактическую активность компании уточняем перед началом.": "Çalışan olmadan ayda en fazla 5 belge. Sıfır raporlama; Başlamadan önce şirketin fiili faaliyetini netleştiriyoruz.",
   "До 10 документов и 1 сотрудника в месяц. Налог с оборота, без ВЭД и расширенной отчётности.": "Ayda en fazla 10 belge ve 1 çalışan. Ciro vergisi, dış ticaret faaliyetleri ve genişletilmiş raporlama hariç.",
   "До 15 документов и 3 сотрудников в месяц. Налог с оборота, без ВЭД и расширенной отчётности.": "Ayda en fazla 15 belge ve 3 çalışan. Ciro vergisi, dış ticaret faaliyetleri ve genişletilmiş raporlama hariç.",
-  "Для выбранного сочетания налогового режима и операций стоимость согласуем индивидуально. Стандартные тарифы действующей бухгалтерии начинаются от 150 $ в месяц.": "Seçilen vergi rejimi ve işlem kombinasyonu için maliyet ayrı ayrı kararlaştırılacaktır. Cari muhasebe için standart oranlar aylık 150 dolardan başlar."
+  "Для выбранного сочетания налогового режима и операций стоимость согласуем индивидуально. Стандартные тарифы действующей бухгалтерии начинаются от 150 $ в месяц.": "Seçilen vergi rejimi ve işlem kombinasyonu için maliyet ayrı ayrı kararlaştırılacaktır. Cari muhasebe için standart oranlar aylık 150 dolardan başlar.",
+  "YATOGO сопровождает регистрацию и дальнейший запуск бизнеса в Узбекистане. Регистрация ООО — от 650 $, срок — от 2–3 рабочих дней.": "YATOGO, Özbekistan'da şirket kuruluşu ve işin başlatılması sürecinde destek verir. LLC kaydı 650 $'dan başlar, süre 2–3 iş gününden itibaren."
 }

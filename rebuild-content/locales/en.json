@@ -2344,7 +2344,7 @@
   "ПИНФЛ используется для OneID, государственных, банковских и договорных процедур, поэтому иностранному учредителю он часто необходим.": "PINFL is used for OneID, government, banking and contractual procedures, so it is often necessary for a foreign founder.",
   "Корпоративное назначение и право выполнять трудовую деятельность — разные вопросы. В зависимости от статуса может потребоваться подтверждение права на работу.": "Corporate appointment and the right to perform employment are different issues. Depending on status, proof of eligibility to work may be required.",
   "Обработка корректного заявления может занимать до 30 минут, но документы, ПИНФЛ, ЭЦП, разрешения и банковская проверка увеличивают общий срок. YATOGO регистрирует ООО: Classic — от 3 рабочих дней, Business и Premium — от 2.": "Processing a correct application can take up to 30 minutes, but documents, PINFL, digital signature, permits and bank verification increase the total period. YATOGO accompanies the project from 2 working days.",
-  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "There is no single amount. YATOGO calculates the cost individually, taking into account documents, address, director, bank and support format.",
+  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "There is no single amount. Costs depend on documents, power of attorney, legal address, director, bank, licenses and scope of support. YATOGO calculates the cost individually.",
   "Это зависит от банка, состава участников и дистанционной идентификации. Для компании с иностранным учредителем удалённое открытие нельзя считать гарантированным.": "This depends on the bank, the composition of participants and remote identification. For a company with a foreign founder, remote opening cannot be considered guaranteed.",
   "Закон об обществах с ограниченной ответственностью № 310-II": "Law on Limited Liability Companies No. 310-II",
   "Закон об инвестициях и инвестиционной деятельности № ЗРУ-598": "Law on Investments and Investment Activities No. ZRU-598",
@@ -2400,7 +2400,6 @@
   "банк выбирают только после регистрации;": "a bank is chosen only after registration;",
   "не проверено право иностранного директора на работу;": "the foreign director’s right to work has not been verified;",
   "регистрацию компании ошибочно считают полностью готовым запуском бизнеса.": "registration of a company is mistakenly considered to be a completely ready-made launch of a business.",
-  "YATOGO сопровождает регистрацию и дальнейший запуск бизнеса в Узбекистане. Срок сопровождения — от 2 рабочих дней, стоимость рассчитывается индивидуально.": "YATOGO accompanies the registration and further launch of a business in Uzbekistan. Support period is from 2 working days, the cost is calculated individually.",
   "Полная инструкция по открытию ООО": "Complete instructions for opening an LLC",
   "Документы для иностранного учредителя": "Documents for a foreign founder",
   "ПИНФЛ для иностранца": "PINFL for a foreigner",
@@ -3187,7 +3186,6 @@
   "Банковское здание, карточка компании и документы для проверки": "Bank building, company card and documents for verification",
   "Расчёт неполный: заполните расходы из вашего предложения. Пустое поле не означает бесплатную услугу.": "Calculation is incomplete: fill in the costs from your proposal. An empty field does not mean a free service.",
   "Расходы на запуск и ежемесячное обслуживание показаны отдельно. Включённые в пакет услуги не учитывайте повторно.": "Startup and monthly maintenance costs are shown separately. Do not count the services included in the package again.",
-  "Пакеты YATOGO стоят от 650 $ (Classic) до 1 150 $ (Premium), удалённая регистрация по доверенности — 1 400 $. Отдельно могут понадобиться госпошлины, переводы, доверенность и юридический адрес.": "There is no single amount. Costs depend on documents, power of attorney, legal address, director, bank, licenses and scope of support. YATOGO calculates the cost individually.",
   "Директор, юридический адрес и ЭЦП": "Director, legal address and digital signature",
   "Нет. Она зависит от учредителей, документов, юридического адреса, директора, банка и формата сопровождения.": "No. It depends on the founders, documents, legal address, director, bank and support format.",
   "Бухгалтерия, банковское обслуживание, юридический адрес, отчётность и отраслевые разрешения при необходимости.": "Accounting, banking services, legal address, reporting and industry permits if necessary.",
@@ -3269,5 +3267,6 @@
   "До 5 документов в месяц, без сотрудников. Нулевая отчётность; фактическую активность компании уточняем перед началом.": "Up to 5 documents per month, without employees. Zero reporting; We clarify the actual activity of the company before starting.",
   "До 10 документов и 1 сотрудника в месяц. Налог с оборота, без ВЭД и расширенной отчётности.": "Up to 10 documents and 1 employee per month. Turnover tax, without foreign trade activities and extended reporting.",
   "До 15 документов и 3 сотрудников в месяц. Налог с оборота, без ВЭД и расширенной отчётности.": "Up to 15 documents and 3 employees per month. Turnover tax, without foreign trade activities and extended reporting.",
-  "Для выбранного сочетания налогового режима и операций стоимость согласуем индивидуально. Стандартные тарифы действующей бухгалтерии начинаются от 150 $ в месяц.": "For the selected combination of tax regime and transactions, the cost will be agreed individually. Standard rates for current accounting start at $150 per month."
+  "Для выбранного сочетания налогового режима и операций стоимость согласуем индивидуально. Стандартные тарифы действующей бухгалтерии начинаются от 150 $ в месяц.": "For the selected combination of tax regime and transactions, the cost will be agreed individually. Standard rates for current accounting start at $150 per month.",
+  "YATOGO сопровождает регистрацию и дальнейший запуск бизнеса в Узбекистане. Регистрация ООО — от 650 $, срок — от 2–3 рабочих дней.": "YATOGO supports the registration and launch of businesses in Uzbekistan. LLC registration from $650, timeline from 2–3 working days."
 }
